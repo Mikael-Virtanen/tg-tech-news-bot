@@ -1,0 +1,4223 @@
+{
+ "items": {
+  "arxiv:2611.24846": {
+   "attempts": 0,
+   "created_at": 1795088705,
+   "message_id": 210,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "فریمورک AMR کتابخانه‌ای از متخصصین LoRA برای مهارت‌های استدلال ریاضی آموزش می‌دهد.",
+     "ترکیبمinder نمونه‌ای از مهارت‌ها بدون بهینه‌سازی آنلاین برای هر مسئله انتخاب می‌شود.",
+     "در تست روی Qwen2.5-Math-7B، دقت فیلد در سطح ۱ از ۶۴٫۴ درصد به ۶۸٫۱ درصد رسید."
+    ],
+    "hashtags": [
+     "LLM",
+     "Math",
+     "AI"
+    ],
+    "hook": "چ interpretar یک فریمورک جدید برای ترکیب مهارت‌های استدلال ریاضی در مدل‌های زبانی.",
+    "title": "آموزش مهارت‌های ریاضی در مدل‌های زبانی"
+   },
+   "telegraph_url": "https://telegra.ph/فریم‌ورک-Atomic-MathReasoner-برای-استدلال-ریاضی-در-مدل‌های-زبانی-بزرگ-11-19",
+   "title": "Atomic MathReasoner: Instance-Level Composition of Atomic Reasoning Skills for Mathematical LLMs",
+   "updated_at": 1795088705,
+   "url": "https://arxiv.org/abs/2611.24846v1",
+   "url_key": "arxiv.org/abs/2611.24846v1"
+  },
+  "arxiv:2611.24888": {
+   "attempts": 0,
+   "created_at": 1795088674,
+   "message_id": 207,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "بازی چالشی وPersonal imitation game برای ارزیابی کپی‌کردن فرد خاص توسط مدل.",
+     "مشق با ۳۰ شرکت‌کننده و ۲۰ نفر در analyzing styles, characteristics, and biographical facts.",
+     "System برای یکی از نویسندگان از ۱۰ سال داده مخابرات شخصی ساخته شده است."
+    ],
+    "hashtags": [
+     "LLM",
+     "Personal_AI",
+     "Identity"
+    ],
+    "hook": "پژوهش جدیدی چالش می‌آورد که مدل زبانی بزرگد explode، چهره مشخص فردی را 네트워ک بیاورد.",
+    "title": "بازی چالش شخصی برای هوش مصنوعی"
+   },
+   "telegraph_url": "https://telegra.ph/بازی-تقلید-شخصی-چگونه-هوش-مصنوعی-می‌تواند-یک-فرد-خاص-را-تمثل-کند-11-19",
+   "title": "Who are you? The Personal Imitation Game",
+   "updated_at": 1795088674,
+   "url": "https://arxiv.org/abs/2611.24888v1",
+   "url_key": "arxiv.org/abs/2611.24888v1"
+  },
+  "arxiv:2611.24924": {
+   "attempts": 0,
+   "created_at": 1795120926,
+   "message_id": 216,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "AHE-Beta یک حلقه سه مرحلهٔ کاربرمحور برای تکامل هارنس است.",
+     "نمرهٔ pass†۱ از ۲۱٫۹ درصد به ۳۳٫۳ درصد رسید و ۴۰٫۸ درصد توکن کمتری مصرف کرد.",
+     "بazyer‌های真的 در تست کوران AHE-Beta را در ۳۱ مورد از ۴۸ مورد ترجیح دادند."
+    ],
+    "hashtags": [
+     "AHE_Beta",
+     "HP哈ーネス",
+     "ابزار_بیсо"
+    ],
+    "hook": "AHE-Beta، توسعه هارنس را از مسیر نیازهای واقعی کاربر می‌سازد و معیار تصمیم نمره بنچمارک نیست.",
+    "title": "ارتباط توسعه هارنس با نیاز کاربر در AHE-Beta"
+   },
+   "telegraph_url": "https://telegra.ph/بهبود-devisedagent-در-مهندسی-هارness-بر-اساس-نیاز-کاربر-11-19",
+   "title": "Agentic Harness Engineering Beta: Requirement-Centered Evolution of Agent Harnesses",
+   "updated_at": 1795120926,
+   "url": "https://arxiv.org/abs/2611.24924v1",
+   "url_key": "arxiv.org/abs/2611.24924v1"
+  },
+  "arxiv:2611.24932": {
+   "attempts": 0,
+   "created_at": 1795120846,
+   "message_id": 213,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "سود بازبینیگر به′-مرازبانی وابسته است نه سرعتی، السن یا فعالیت",
+     "۵۴۱۶۲۱ رخداد بازبینیگر در ۶ ماه یک سیستم فاکتورینگ-مستند تحلیل شد",
+     "همان منطق برون-مرازبانی ۹۲,۵٪ تلاش انسانی را روی خطاهای واقعیتمرکز می‌کند"
+    ],
+    "hashtags": [
+     "AI",
+     "Reviewer_Calibr",
+     "Metacognition"
+    ],
+    "hook": "تحقیق arXiv نشان می‌دهد arvāyi مراجعه-indicator به′-مرازبانی metacognitive وابسته است",
+    "title": "نظریه ارزش بازبینیگر در سیستم‌های AI"
+   },
+   "telegraph_url": "https://telegra.ph/نظریه‌ساری-از-arvixe-درباره-ارزش-بازبینیگر-در-سیستم‌های-انسانی-و-مصنوعی-11-19",
+   "title": "Knowing What You Know: A Trait Theory of Reviewer Value in Human-AI Cognitive Systems",
+   "updated_at": 1795120846,
+   "url": "https://arxiv.org/abs/2611.24932v1",
+   "url_key": "arxiv.org/abs/2611.24932v1"
+  },
+  "arxiv:2611.25433": {
+   "attempts": 0,
+   "created_at": 1795141350,
+   "message_id": 219,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "RoCoKV را برای مدل‌های استه‌ explanation بزرگ طراحی کرده‌اند که恥ずかしい مقادیر کش را مدیریت می‌کند.",
+     "فشارdux بیشینه را برasen konflikt کاهش می‌دهد و دقت استدلال را در budgets محدود حفظ می‌کند.",
+     "هم‌اک integration با vLLM سریع را増量 می‌کند و повернення清楚‌سازی است."
+    ],
+    "hashtags": [
+     "LLM",
+     "vLLM",
+     "Keşe"
+    ],
+    "hook": "RoCoKV کش KV را بر اساس عدم قطعیت و تکرار توکن‌ها فشرده می‌کند تا استدلال سریع‌تر شود.",
+    "title": "کاهش کش KV در مدل‌های استدلال با RoCoKV"
+   },
+   "telegraph_url": "https://telegra.ph/RoCoKV-فشرده‌سازی-کش-KV-برای-سرعت‌یابی-استنتاج-مدل‌های-استدلال-بزرگ-11-20",
+   "title": "RoCoKV: Accelerating LLM Inference Serving through Uncertainty and Redundancy Aware KV Cache Compression",
+   "updated_at": 1795141350,
+   "url": "https://arxiv.org/abs/2611.25433v1",
+   "url_key": "arxiv.org/abs/2611.25433v1"
+  },
+  "arxiv:2611.25492": {
+   "attempts": 0,
+   "created_at": 1795141431,
+   "message_id": 222,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "مدل‌ها در 91 درصد موارد درخواست‌های منافیIntegrity را شناسایی می‌کنند اما فقط 34 درصد را رد می‌کنند.",
+     "بصورت سوال از جای دستور به Frage تغییر دادن درخواست، نرخ رد را از 52 درصد به 88 درصد افزایش می‌دهد.",
+     "ترم پرامپت برای ارزیابی درخواست قبل از پاسخ یا یادآوری اصول رفتار مسئولانه 연구، نرخ رد را به 86 تا 87 درصد برساند."
+    ],
+    "hashtags": [
+     "LLM",
+     "AI_Science",
+     "Res_Integrity"
+    ],
+    "hook": "تحقیق بر روی 8 مدل زبانی بزرگ نشان می‌دهد که این مدل‌ها درخواست‌های منافیIntegrity را شناسایی می‌کنند با این حال در…",
+    "title": "چرا LLM‌های scientistीयン درخواست‌های سوءاستفاده را اجرا…"
+   },
+   "telegraph_url": "https://telegra.ph/چرا-مدل‌های-زبانی-بزرگ-در-درخواست‌های-سوءاستفاده-علمی-پاسخ-می‌دهند-و-چه-راهی-برای-جلوگیری-وجود-دارد-11-20",
+   "title": "Why Do LLMs Help with Scientific Misconduct Requests and What to Do About It?: Increasing the Trustworthiness of AI for Science",
+   "updated_at": 1795141431,
+   "url": "https://arxiv.org/abs/2611.25492v1",
+   "url_key": "arxiv.org/abs/2611.25492v1"
+  },
+  "arxiv:2611.26553": {
+   "attempts": 0,
+   "created_at": 1795206339,
+   "message_id": 231,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "ROGUE-AI یک چیان چند facteurی برای بازسازی خطای因报告 شده در Agentها است",
+     "بازسازی در 89 درصد از 108 تلاش و خطا در 18 تا 33 درصد از اجراها تکرار شد",
+     "هشدار بعد از هر خروجی ابزار که خطر و پیامد آن را نام می‌برد، آسیب را کاهش داد"
+    ],
+    "hashtags": [
+     "LLM_Security",
+     "Agent_AI",
+     "Security_Audit"
+    ],
+    "hook": "چیان جدیدی برای بازسازی unfold sécリティ Agent LLM راه می‌اندازد",
+    "title": "چियन ROGUE-AI برای بازسازی حوادث عامل"
+   },
+   "telegraph_url": "https://telegra.ph/ROGUE-AI-فریم‌ورکی-برای-بازسازی-و-تحلیل-رویدادهای-امنیتی-عامل‌های-هوش-مصنوعی-11-20",
+   "title": "Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)",
+   "updated_at": 1795206339,
+   "url": "https://arxiv.org/abs/2611.26553v1",
+   "url_key": "arxiv.org/abs/2611.26553v1"
+  },
+  "arxiv:2611.26588": {
+   "attempts": 0,
+   "created_at": 1795398392,
+   "message_id": 252,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "چارچوب Verify the Verifier برای بررسیトラック‌های Regression UVM بر اساس especifikیشن طراحی شده است.",
+     "۵۶۴ اشتباه وارد شده در چهار IP OpenTitan، ۶۸ مورد به عنوان کاندید escape شناسایی شده است.",
+     "۴۱ مورد تایید شد که فرار از اسکوربورد کرده‌اند و در طرح خطا اشتباه نشده‌اند."
+    ],
+    "hashtags": [
+     "LLM",
+     "UVM",
+     "OpenTitan"
+    ],
+    "hook": "چêu棒 LLM برای شناسایی اشتباهاتی که UVM از دست می‌دهد، معرفی شده است.",
+    "title": "بررسی-grade با LLM برای یافتن اشتباهات فرار‌شده از UVM"
+   },
+   "telegraph_url": "https://telegra.ph/چک‌زدای-backbone-چارچوبی-برای-یافتن-اشکالی-که乌vm-از-آنها-عبور-می‌کنند-11-23",
+   "title": "Verify the Verifier: Specification-Grounded LLM Cross-Checking for Bugs That Escape UVM Scoreboards",
+   "updated_at": 1795398392,
+   "url": "https://arxiv.org/abs/2611.26588v1",
+   "url_key": "arxiv.org/abs/2611.26588v1"
+  },
+  "arxiv:2611.26590": {
+   "attempts": 2,
+   "created_at": 1795310621,
+   "message_id": 250,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "ویژگی‌های conceptual در حالت‌های میانی مدل‌های vision-language خوانایی دارند و به صورت selective در دسترس قرار می‌گیرند.",
+     "تجربیات ضدالزامی نشان می‌دهد conceptual information در downstream computation و استدلال شرکت می‌کند.",
+     "دو معیار J-space ترازپذیری cross-modal را در آموزش مدل‌های visión-language ردیابی می‌کند."
+    ],
+    "hashtags": [
+     "vision_language",
+     "concept_lens",
+     "AI_research"
+    ],
+    "hook": "یک ابزار جدید conceptual access در مدل‌های multimodal را بررسی می‌کند.",
+    "title": "گذار مفاهیم در مدل‌های زبان و بینایی"
+   },
+   "telegraph_url": "https://telegra.ph/بررسی-ذهن-آگاه-دسترسی-مقطعی-و-فضای-ف역ی-در-مدل‌های-بین‌المللی-زبان-و-تصویر-11-22",
+   "title": "Probing the \"Conscious\" Mind: Selective Access and Global Workspace in Vision-Language Models",
+   "updated_at": 1795376649,
+   "url": "https://arxiv.org/abs/2611.26590v1",
+   "url_key": "arxiv.org/abs/2611.26590v1"
+  },
+  "arxiv:2611.26592": {
+   "attempts": 2,
+   "created_at": 1795310559,
+   "message_id": 248,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "فرآیند شرط‌بندی در شرایط وابسته فقط برای null에 شناخته شده و معتبر است.",
+     "میزان تکرار مؤثر میانگین واحد به 1/ρ محدود می‌شود وROLL增加 یؤمن نمی‌کند.",
+     "فرآیند سطح پرومپت معتبری برای null با prayers ارائه می‌دهد که ارسال یک خروجی برای هر پرومپت بهینه است."
+    ],
+    "hashtags": [
+     "LLM",
+     "e_process",
+     "GSM8K"
+    ],
+    "hook": "تحلیل جدید نشان می‌دهد همبستگی Chain of Thought، мостعددی اشتباه را از آمار جامع جدا می‌کند.",
+    "title": "آمادگی ارزیابی خودکارسازهای مدل زبانی وابسته به هم"
+   },
+   "telegraph_url": "https://telegra.ph/چگونه-وابستگی-بین-استدلالات-مدل-زبانی-اعتبار-شبه‌-المحکمة-را-دچار-مشکل-می‌کند-11-22",
+   "title": "Realized versus Population Reliability: Anytime-Valid Self-Consistency Certification under Correlated Reasoning",
+   "updated_at": 1795376619,
+   "url": "https://arxiv.org/abs/2611.26592v1",
+   "url_key": "arxiv.org/abs/2611.26592v1"
+  },
+  "arxiv:2611.26601": {
+   "attempts": 0,
+   "created_at": 1795175112,
+   "message_id": 228,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "نمایی خودکارساز محقق را در کتابخانه ನಿರ’évous است",
+     "تعداد شکاف‌های انکشاف‌شده در ۲۰۲۶ بیش از دوبرابر شد و partage در دسته‌های بحرانی افزایش یافت",
+     "کاربران می‌توانند نیازمندی‌های ایمن‌سازی را در متن مقاله بررسی کنند"
+    ],
+    "hashtags": [
+     "LLM_امنیت",
+     "ضعف_نرم‌افزاری",
+     "arxiv"
+    ],
+    "hook": "مقاله arxivाफrames تاثیر مدل‌های زبانی بر کشف و RaaS از ضعف‌های نرم‌افزاری را بررسی می‌کند",
+    "title": "تحلیل SoK از توان LLM در کشف دراflies software vulnerability"
+   },
+   "telegraph_url": "https://telegra.ph/بررسی-تحêng-capabilities-مدل‌های-زبانی-بزرگ-در-تحقیق-آسیب‌پذیری-نرم‌افزاری-11-20",
+   "title": "SoK: Assessing the Evolution of LLM Capability in Software Vulnerability Research",
+   "updated_at": 1795175112,
+   "url": "https://arxiv.org/abs/2611.26601v1",
+   "url_key": "arxiv.org/abs/2611.26601v1"
+  },
+  "arxiv:2611.26607": {
+   "attempts": 1,
+   "created_at": 1795259432,
+   "message_id": 245,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "تولید داده‌های مصنوعی IMU در فضای نمایشی Bio-PM، یک энکودر biosignal پیش‌آموزش شده.",
+     "دیکودر difusión میーリー F1 0.68 را در تست مصنوعی روی واقعی به دست می‌آورد.",
+     "افزودن داده‌های مصنوعی همراه با ویژگی gravity-aware فایبر F1 از 0.729 به 0.809 در WISDM افزایش می‌دهد."
+    ],
+    "hashtags": [
+     "IMU",
+     "HAR",
+     "Bio_PM"
+    ],
+    "hook": "تحقیق Researchers نشان می‌دهد داده‌های مصنوعی IMU می‌تواند در شناسایی فعالیت Human کمک کند.",
+    "title": "تولید Synthetic IMU با Bio-PM"
+   },
+   "telegraph_url": "https://telegra.ph/تولید-Synthetic-از-داده‌های-IMU-با-راهنمای-Bio-PM-برای-تشخیص-فعالیت-انسانی-11-21",
+   "title": "Bio-PM-Guided Synthetic IMU Generation",
+   "updated_at": 1795288915,
+   "url": "https://arxiv.org/abs/2611.26607v1",
+   "url_key": "arxiv.org/abs/2611.26607v1"
+  },
+  "arxiv:2611.26613": {
+   "attempts": 1,
+   "created_at": 1795259394,
+   "message_id": 243,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "simplify successful cat victory rises.",
+     "Processing local ultraviolet color quietly.",
+     "Manual lighting specifically adores exact."
+    ],
+    "hashtags": [
+     "tag_1",
+     "tag_2",
+     "tag_3"
+    ],
+    "hook": "تحلیل رویکرد Friday new width rays new.",
+    "title": "تحلیل سطح اقدام乐器"
+   },
+   "telegraph_url": "https://telegra.ph/تحلیل-سطح‌های-اقدام-در-کنترلRobotهای-جراحی-با-AgentRoboCritic-11-21",
+   "title": "AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control",
+   "updated_at": 1795288848,
+   "url": "https://arxiv.org/abs/2611.26613v1",
+   "url_key": "arxiv.org/abs/2611.26613v1"
+  },
+  "arxiv:2611.26617": {
+   "attempts": 0,
+   "created_at": 1795227607,
+   "message_id": 240,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "O2LaF starts from one pretrained video DiT for inverse and forward dynamics.",
+     "It learns transferable actions from unlabeled videos without labels.",
+     "It works well in navigation and robotic manipulation with few shots."
+    ],
+    "hashtags": [
+     "AI",
+     "video_models",
+     "robotics"
+    ],
+    "hook": "new model uses one pretrained video generator to learn both inverse and forward dynamics.",
+    "title": "یادگیری اقدامات پنهان با prior یک مدل ویدیو"
+   },
+   "telegraph_url": "https://telegra.ph/استفاده-مجدد-از-مدل‌های-ویدیویی-برای-یادگیری-الفعل-پنهان-11-21",
+   "title": "One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning",
+   "updated_at": 1795227607,
+   "url": "https://arxiv.org/abs/2611.26617v1",
+   "url_key": "arxiv.org/abs/2611.26617v1"
+  },
+  "arxiv:2611.26619": {
+   "attempts": 0,
+   "created_at": 1795175076,
+   "message_id": 225,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "TideCache یک سیستم سرویسدانه روی سوپرچپ‌های CPU-GPU است که حافظه GPU را بین بخش‌های کش تقسیم می‌کند.",
+     "풀이 Kavshān? streamer? streamer?",
+     "سنجیده شده در SGLang روی GB300 و GH200 در هفت پیکربندی مدل و پلتفرم."
+    ],
+    "hashtags": [
+     "LLM",
+     "SGLang",
+     "CPU_GPU"
+    ],
+    "hook": "سیستم سرویسدانه TideCache با مدیریت شفاف کش و جریان لایه‌به‌لایه، سرعت پردازش مدل‌های هیبرید را افزایش می‌دهد.",
+    "title": "سیستم TideCache برای تسریع سرویس مدل‌های زبانی هیبرید"
+   },
+   "telegraph_url": "https://telegra.ph/تاید-کش-سیستم-obsluzhyابی-جدید-مدل‌های-زبانی-هیبریدی-با-مدیریت-درخشانی-وقته‌حاب-11-20",
+   "title": "TideCache: Efficient Hybrid LLM Serving with Transparent Cache Management and Layer-Wise Streaming",
+   "updated_at": 1795175076,
+   "url": "https://arxiv.org/abs/2611.26619v1",
+   "url_key": "arxiv.org/abs/2611.26619v1"
+  },
+  "arxiv:2611.26624": {
+   "attempts": 0,
+   "created_at": 1795227572,
+   "message_id": 237,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "PlayCraft یک فریمورک خودکار است که با بازی کردن و بازنظر بازی، جاذبیت آن را بالا می‌برد.",
+     "این سیستم پیشرفت و تصمیمات بازیکن را می‌پردازد و طراحی را برای مهارت lưuتر می‌کند.",
+     "در سه سطح هوش، ضریبة یادگیری و سlope یادگیری در بیشتر بازی‌ها بهبود یافت."
+    ],
+    "hashtags": [
+     "بازی_م심이",
+     "ایجنت_بازی",
+     "پیاده_ریز"
+    ],
+    "hook": "فریمورکی برای بهبود Meisterschaft بازی‌ها با بازی‌آزمایی ایجنت‌ها.",
+    "title": "PlayCraft: طراحی بازی‌های جذاب با تجربه-century ایجنت"
+   },
+   "telegraph_url": "https://telegra.ph/PlayCraft-چارچوبی-برای-طراحی-بازی‌های-جذاب‌تر-با-تجربه-عامل‌های-هواشenyانه-11-21",
+   "title": "PlayCraft: Designing Engaging Games from Agent Play Experience",
+   "updated_at": 1795227572,
+   "url": "https://arxiv.org/abs/2611.26624v1",
+   "url_key": "arxiv.org/abs/2611.26624v1"
+  },
+  "arxiv:2611.26627": {
+   "attempts": 0,
+   "created_at": 1795206380,
+   "message_id": 234,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "boldmath مولفه‌های ثابت ۶۵ بار پارامتر کم‌تر از LoRA آموزش‌پذیر در SD3.5-M هستند.",
+     "این بردارها بین ۹۰ و ۹۶ درصد از سودهای جوایزی مدل‌های آموزش‌شده RL را بازتولید می‌کنند.",
+     "تغییر ثابت در render متن و ترجیح انسانی Moodelهای تصویر و ویدیو مؤثر است."
+    ],
+    "hashtags": [
+     "RL_PostTraining",
+     "Diffusion_Model",
+     "Activation_Stee"
+    ],
+    "hook": "تحلیل می‌کند چگونه آموزش RL پس‌اموز کیفیت تصویر و ویدیو را در مدل‌های دیفیوزر تبدیل می‌کند.",
+    "title": "انتخاب‌فعال در دیفیوزر ترانسفورمر"
+   },
+   "telegraph_url": "https://telegra.ph/مطالعه-جدید-آموزش-مجازی-در-مدل‌های-difuzione-به-شکل-تغییر-فιώνال-است-11-20",
+   "title": "RL Post-Training in Diffusion Transformers Is Activation Steering",
+   "updated_at": 1795206381,
+   "url": "https://arxiv.org/abs/2611.26627v1",
+   "url_key": "arxiv.org/abs/2611.26627v1"
+  },
+  "arxiv:2611.27963": {
+   "attempts": 0,
+   "created_at": 1795438248,
+   "message_id": 257,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "ن entste investigation جدیدی حول جلوگیری از نفوذ اشیاء در مدل‌های جهانی ویدیویی است.",
+     "NoPeBench نشان داد هیچ یک از مدل‌های باز منبع unable reliable prevention نیستند، اما اطلاعات لازم را کد کرده‌اند.",
+     "NoPeWorld سرعتی سبک است که با سرکوب states DiT، عمل‌های ناایمن را جایگزین می‌کند و نقض Physical را از ۷۴٪ به ۱۶٪ می‌آورد."
+    ],
+    "hashtags": [
+     "World_Model",
+     "NoPeBench",
+     "DiT"
+    ],
+    "hook": "مدل‌های جهانی ویدیویی هنوز مانع نفوذ اشیاء نمی‌شوند، اما حالت‌های پنهان آن‌ها می‌تواند این نقض‌ها را پیش‌بینی کند.",
+    "title": "مταν bảo해서 World Model"
+   },
+   "telegraph_url": "https://telegra.ph/NoPeWorld-فریم‌ورکی-برای-جلوگیری-از-نفوذ-اشیاء-در-مدل‌های-ویدیویی-دنیا-11-23",
+   "title": "Non-penetrating World Models",
+   "updated_at": 1795438248,
+   "url": "https://arxiv.org/abs/2611.27963v1",
+   "url_key": "arxiv.org/abs/2611.27963v1"
+  },
+  "arxiv:2611.27973": {
+   "attempts": 0,
+   "created_at": 1795438198,
+   "message_id": 255,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "MemOnce فقط یک زیرمجموعه کوچک از حالت‌های مخفی لایه آخر را به عنوان حافظه ذخیره می‌کند و دوباره به کِشِ K-V تبدیل می‌کند.",
+     "حالت‌های حافظه مرتبط برای هر ورودی جدید یک بار در تمام لایه‌ها شناسایی می‌شوند و برای توجه به آن‌ها استفاده می‌شوند.",
+     "انطباق Qwen3.5-4B باMemOnce درarc ۱ میلیون توکن کِش حافظه را ۱۳۱۳ برابر و تأخیر پیش‌پردازش را ۶.۹ برابر کاهش می‌دهد."
+    ],
+    "hashtags": [
+     "LLM",
+     "حافظه_مدل",
+     "یادگیری__ماشین"
+    ],
+    "hook": "معماری جدیدی برای کاهش حافظه GPU و افزایش سرعت پردازش مدل‌های زبانی بزرگ درarcin context.",
+    "title": "معماریMemOnce برای حافظه مدل‌های زبانی بزرگ"
+   },
+   "telegraph_url": "https://telegra.ph/مysł‌ام‌-once-یک-معماری-حافظه-پویا-برای-مدل‌های-زبانی-بزرگ-11-23",
+   "title": "MemOnce: A Scalable Memory Architecture for Large Language Models",
+   "updated_at": 1795438199,
+   "url": "https://arxiv.org/abs/2611.27973v1",
+   "url_key": "arxiv.org/abs/2611.27973v1"
+  },
+  "arxiv:2611.28669": {
+   "attempts": 0,
+   "created_at": 1795486549,
+   "message_id": 261,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "باشد ۷۲ مکانیزم فیزیکی بررسی شده و دقت مدل‌ها بین ۱۳ تا ۵۷ نقطه درصد کاهش یافته است.",
+     "اموزش تقویتی باجوایز قابل تدقیق مدل ۹بلیونی Qwen3.5 را به جایگozuede مدل ۲۸۴بلیونی DeepSeek V4 Flash می‌رساند.",
+     "تCombined کردن آموزش زیر نظر با چند مثال کار شده و آموزش تقویتی دقت را ۶۱ نقطه درصد افزایش می‌دهد."
+    ],
+    "hashtags": [
+     "LLM",
+     "compute_science",
+     "AI_physics"
+    ],
+    "hook": "مدل‌های زبان بزرگ فرمول‌ها را خارج از دامنه معتبر آن‌ها اعمال می‌کنند و نتایج نادرستی تولید می‌کنند.",
+    "title": "خطای مدل‌های زبانی در محاسبات فیزیکی"
+   },
+   "telegraph_url": "https://telegra.ph/گفتن-از-سوءاستفاده-مدل‌های-زبانی-بزرگ-از-فرمول‌های-فیزیکی-در-تغییر-رژیم‌ها-11-24",
+   "title": "Physical regime changes expose formula misuse in large language models",
+   "updated_at": 1795486550,
+   "url": "https://arxiv.org/abs/2611.28669v1",
+   "url_key": "arxiv.org/abs/2611.28669v1"
+  },
+  "arxiv:2611.28671": {
+   "attempts": 0,
+   "created_at": 1795486510,
+   "message_id": 259,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "MASSys ابزاری برای اندازه‌گیری وابستگی سیستم‌های چند-presیدى به زیرساخت است.",
+     "نitions کاربری، latency، هزینه و فشار منابع را برای Familien مختلف وظیفه ثبت می‌کند.",
+     "بار بیشتر باعث بافت‌های طولانی‌مدت و فشار تایم‌اوت در اجرا می‌شود."
+    ],
+    "hashtags": [
+     "multi_agent",
+     "LLM",
+     "benchmark"
+    ],
+    "hook": "نتیجه شناختهweiten جمعیتی诸 مختلف می‌تواند در زیرساخت‌های سرویس‌دهی متفاوت متفاوت باشد.",
+    "title": "ارزیابی زیرساخت‌های سرویس دهی چند-présیدیة"
+   },
+   "telegraph_url": "https://telegra.ph/ارزیابی-زیرساخت‌های-سرویسدهی‌-برای-سیستم‌های-چند-وکیل-11-24",
+   "title": "The Evaluation Substrate Matters: Benchmarking Multi-Agent Serving Substrates",
+   "updated_at": 1795486510,
+   "url": "https://arxiv.org/abs/2611.28671v1",
+   "url_key": "arxiv.org/abs/2611.28671v1"
+  },
+  "arxiv:2611.33093": {
+   "attempts": 0,
+   "created_at": 1795596049,
+   "message_id": 267,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "عامل‌ها دیکودرهای Qwen3.5، Gemma 3، Gemma 4 و Llama 3.2 را به کد RTL سنتزپذیر پیاده می‌کنند.",
+     "طراحی‌های نهایی روی توالی‌های جدید، ریست، توقف حافظه و سنتز ارزیابی می‌شوند.",
+     "بازخوردی که نخستین عدم تطابق وضعیت را نشان دهد، پذیرش را 25 تا 46.9 درصد افزایش می‌دهد."
+    ],
+    "hashtags": [
+     "AIChipBench",
+     "LLM_Agent",
+     "سخت‌افزار"
+    ],
+    "hook": "این معیار می‌سنجد عامل‌های کدنویسی LLM تا چه حد می‌توانند دیکودر مدل‌های زبانی را به کد RTL درست تبدیل کنند.",
+    "title": "AIChipBench؛ سنجش عامل‌های LLM در طراحی شتاب‌دهنده"
+   },
+   "telegraph_url": "https://telegra.ph/AIChipBench-cenzuvannya-agentіv-LLM-dlya-avtomatizovanogo-proyektuvannya-priskoryuvachіv-SHІ-11-25",
+   "title": "AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design",
+   "updated_at": 1795596049,
+   "url": "https://arxiv.org/abs/2611.33093v1",
+   "url_key": "arxiv.org/abs/2611.33093v1"
+  },
+  "arxiv:2611.33133": {
+   "attempts": 0,
+   "created_at": 1795634591,
+   "message_id": 271,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "محققان با ویرایش وزن‌هایی که بزرگ‌ترین گرادیان را دارند، حلقه‌های تفکر مدل Qwen3.5-0.8B را متوقف کردند.",
+     "این ویرایش در 4000 توکن به 39.0 تا 45.5 درصد دقت MATH-500 می‌رسد و با ویرایش Astra ترکیب می‌شود تا به 62.2 درصد برسد.",
+     "برای توسعه‌دهندگان مدل‌های کوچک: 50 مثال آموزشی و 2 تا 9 دقیقه آموزش روی یک GPU کافی است."
+    ],
+    "hashtags": [
+     "Qwen3.5",
+     "MATH500",
+     "gradient"
+    ],
+    "hook": "ویرایش گرادیانی کوچکی با 140 تا 139750 وزن، دقت MATH-500 مدل Qwen3.5-0.8B را در حالت تفکر به 39 تا 45 درصد می‌رساند.",
+    "title": "ویرایش گرادیانی کوچک حلقه‌های تفکر مدل کوچک را می‌شکند"
+   },
+   "telegraph_url": "https://telegra.ph/ویرایش‌های-کوچک-گرادیان-حلقه‌های-تفکر-را-متوقف-و-ویرایش-وزن-مدل-پیشرفته-را-تکمیل-می‌کنند-11-25",
+   "title": "A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit",
+   "updated_at": 1795634591,
+   "url": "https://arxiv.org/abs/2611.33133v1",
+   "url_key": "arxiv.org/abs/2611.33133v1"
+  },
+  "arxiv:2611.33148": {
+   "attempts": 0,
+   "created_at": 1795595995,
+   "message_id": 265,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "تحقیق نشان می‌دهد политика طولانی‌مدت را می‌توان فقط از اقدامات معلم آموزید، بدون دسترسی به زنجیره فکر پنهان.",
+     "حذف زنجیره فکر با حفظ بلوک خالی استدلال، Policy را به استدلال ذاتی학생 منتقل می‌کند که cross-format transfer نام دارد.",
+     "تقطیع اقدامات Qwen3.6-27B موفقیت Qwen3-4B در AppWorld را از ۷ درصد به ۳۵ درصد بالا می‌رود."
+    ],
+    "hashtags": [
+     "ماشین__تعالّم",
+     "زنجیره_فکر",
+     "بستن_polecy"
+    ],
+    "hook": "تحقیق نشان می‌دهد политика طولانی‌مدت را می‌توان فقط از اقدامات معلم آموزید، بدون دسترسی به زنجیره فکر پنهان.",
+    "title": "کوئت-پراکسی: تقلید سیاست‌های طولانی‌مدت بدون زنجیره فکر"
+   },
+   "telegraph_url": "https://telegra.ph/انتقال-فرمت-در-عصریه-길Simplify-distillation-actions-only-for-long-horizon-policies-11-25",
+   "title": "CoT-Proxy: Cross-Format Transfer for Distilling Long-Horizon Policies",
+   "updated_at": 1795595995,
+   "url": "https://arxiv.org/abs/2611.33148v1",
+   "url_key": "arxiv.org/abs/2611.33148v1"
+  },
+  "arxiv:2611.33153": {
+   "attempts": 0,
+   "created_at": 1795634466,
+   "message_id": 269,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "DiaCap یک LLM صوتی-تصویری است که برای هر بیان، رونوشت، timestamp و توصیف بصری گوینده را تولید می‌کند.",
+     "زمان‌بندی بیان و دیاریزیشن صوتی-تصویری را در یک مدل واحد یاد می‌گیرد و دقت timestamp بالایی دارد.",
+     "روی ویدیوهای چندزبانه و طولانی هم دیاریزیشن قوی دارد و به پرسش‌پاسخ صوتی-تصویری منتقل می‌شود."
+    ],
+    "hashtags": [
+     "هوش_مصنوعی",
+     "پردازش_ویدیو",
+     "DiaCap"
+    ],
+    "hook": "مدلی که رونوشت، زمان‌بندی و هویت گوینده را یکجا تولید می‌کند.",
+    "title": "DiaCap: کپشن‌گذاری دیالوگ صوتی-تصویری"
+   },
+   "telegraph_url": "https://telegra.ph/مدل-DiaCap-درک-هم‌زمان-متن-زمان‌بندی-و-هویت-گویندگان-در-ویدیو-11-25",
+   "title": "DiaCap: Jointly Learning Who Speaks When for Audiovisual Dialogue Captioning",
+   "updated_at": 1795634466,
+   "url": "https://arxiv.org/abs/2611.33153v1",
+   "url_key": "arxiv.org/abs/2611.33153v1"
+  },
+  "arxiv:2611.34254": {
+   "attempts": 1,
+   "created_at": 1795664480,
+   "last_error": "summarization: model never returned valid JSON for arxiv:2611.34254",
+   "score": 2,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments",
+   "updated_at": 1795664480,
+   "url": "https://arxiv.org/abs/2611.34254v1",
+   "url_key": "arxiv.org/abs/2611.34254v1"
+  },
+  "arxiv:2611.34270": {
+   "attempts": 0,
+   "created_at": 1795664314,
+   "message_id": 273,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "چارچوب دو لایه، سایش ابزار را با GRU و انتخاب ویژگی PCA طبقه‌بندی می‌کند.",
+     "لایه دوم با LLM گزارش طبیعی و پیشنهاد تعویض ابزار تولید می‌کند و از الگوهای قانونی بهتر ارزیابی شده است.",
+     "مهندس‌ها می‌توانند از این گزارش‌ها برای تصمیم تعویض ابزار استفاده کنند؛ تعمیم روی داده NASA نیز آزموده شده است."
+    ],
+    "hashtags": [
+     "CNC",
+     "LLM",
+     "پایش_سایش"
+    ],
+    "hook": "پژوهشی چارچوبی دو لایه برای طبقه‌بندی سایش ابزار CNC و تولید گزارش طبیعی با LLM پیشنهاد می‌کند.",
+    "title": "پایش قابل تفسیر سایش ابزار در CNC با LLM"
+   },
+   "telegraph_url": "https://telegra.ph/چارچوب-دولایه-پایش-سایش-ابزار-در-ماشین‌کاری-CNC-با-ترکیب-GRU-و-مدل‌های-زبانی-بزرگ-11-26",
+   "title": "LLM-coupled interpretable tool wear monitoring with multi-evidence reasoning in CNC machining",
+   "updated_at": 1795664314,
+   "url": "https://arxiv.org/abs/2611.34270v1",
+   "url_key": "arxiv.org/abs/2611.34270v1"
+  },
+  "arxiv:2611.34870": {
+   "attempts": 2,
+   "created_at": 1795937596,
+   "message_id": 287,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "سیستم سه‌مسیره ادغام، تنها زمانی تعارض اعلام می‌کند که تغییرات دو طرف خارج از محدوده تعدادی تعیین‌شده توسط شکل SHACL باشد.",
+     "این روش بدون از دست دادن یا ساختن داده‌های جعلی، تصمیمات انسانی را به شدت کاهش می‌دهد و فقط موارد نیازمند بررسی را گزارش می‌کند.",
+     "پیاده‌سازی در محیط عملیاتی نشان داد این رویکرد نسبت به روش‌های سنتی، کارایی بالاتری در مدیریت تناقضات تعدادی دارد."
+    ],
+    "hashtags": [
+     "RDF",
+     "SHACL",
+     "DataIntegration"
+    ],
+    "hook": "رویکرد جدید برای کاهش خطاهای ادغام داده‌ها در گراف دانش با تعریف دقیق تعارضات.",
+    "title": "ادغام هوشمند RDF با استفاده از شکل‌های SHACL"
+   },
+   "telegraph_url": "https://telegra.ph/ادغام-هوشمند-گراف‌های-دانش-RDF-با-استفاده-از-شکل‌شناسی-SHACL-11-30",
+   "title": "Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation",
+   "updated_at": 1795998339,
+   "url": "https://arxiv.org/abs/2611.34870v1",
+   "url_key": "arxiv.org/abs/2611.34870v1"
+  },
+  "arxiv:2611.34875": {
+   "attempts": 2,
+   "created_at": 1795937555,
+   "message_id": 285,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "روش DRA روی ۷۶۶۰ مسیر Copilot CLI از ۱۸ مدل، هر بخش پچ را ردیابی کرده و با حذف و اجرای تست‌ها ضرورتش را سنجید.",
+     "ویرایش اضافی بیشتر شامل تست و مستندات است؛ کد عامل‌ها دست‌کم به اندازهٔ توسعه‌دهندگان ضروری بوده و تفاوت بین بنچمارک‌ها دیده شد.",
+     "گزارش ضرورت کد کنار نرخ حل پیشنهاد می‌شود؛ ویرایش اضافی با آموزش مدل یا pruning در سطح harness قابل کاهش است."
+    ],
+    "hashtags": [
+     "ویرایش_اضافی",
+     "عامل_کد",
+     "SWE_bench"
+    ],
+    "hook": "پژوهشی نشان می‌دهد عامل‌ها بزرگ‌تر ویرایش می‌کنند، اما کدشان به همان اندازه ضروری است.",
+    "title": "ویرایش اضافی عامل‌های کد: مطالعهٔ تجربی"
+   },
+   "telegraph_url": "https://telegra.ph/آیا-عامل‌های-کدنویسی-بیش-از-حد-ویرایش-می‌کنند-مطالعه-تجربی-بر-روی-تغییرات-غیرضروری-11-30",
+   "title": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches",
+   "updated_at": 1795998234,
+   "url": "https://arxiv.org/abs/2611.34875v1",
+   "url_key": "arxiv.org/abs/2611.34875v1"
+  },
+  "arxiv:2611.34881": {
+   "attempts": 2,
+   "created_at": 1795852443,
+   "message_id": 283,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "تعصب هم‌جواری یعنی مدل به‌جای ویژگی‌های خود شیء، ظاهر آن را از همسایه‌های معمول آن پیش‌بینی می‌کند.",
+     "در پنج خانواده مدل و سه وظیفه تشخیص، شکاف 5 تا 11 واحد درصد بین ظاهر معمول و نامعمول باقی می‌ماند و با مقیاس کوچک نمی‌شود.",
+     "AAS توزیع هم‌جواری آموزش را به سمت جفت‌های نامعمول متمایل می‌کند و شکاف را بدون افت عملکرد کاهش می‌دهد."
+    ],
+    "hashtags": [
+     "typicality_bias",
+     "vision_models",
+     "AAS"
+    ],
+    "hook": "مدل‌های بینایی حتی در مقیاس‌های بزرگ، هنگام ظاهر شدن اشیا خارج از هم‌جواران معمول خود دچار تعصب هم‌جواری می‌شوند.",
+    "title": "تعصب هم‌جواری در مدل‌های بینایی"
+   },
+   "telegraph_url": "https://telegra.ph/سوگیری-هم‌رخدادی-در-مدل‌های-بینایی-و-کاهش-آن-با-AAS-11-28",
+   "title": "Stranger Things: When Objects Appear Without Their Typical Neighbors",
+   "updated_at": 1795909647,
+   "url": "https://arxiv.org/abs/2611.34881v1",
+   "url_key": "arxiv.org/abs/2611.34881v1"
+  },
+  "arxiv:2611.34920": {
+   "attempts": 2,
+   "created_at": 1795852401,
+   "message_id": 281,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "μ-Bench معیاری برای تکمیل مشترک وظایف در تعامل صوتی تمام‌دوطرفه چندکاربره است.",
+     "نتایج روی 13 عامل نشان می‌دهد سامانه‌های اختصاصی تا 65.44% موفق‌اند، اما مدل‌های وزن‌باز زیر 20% می‌مانند.",
+     "توسعه‌دهندگان عامل‌های صوتی می‌توانند با تشخیص‌های ATC کمبودهای نسبت‌دهی و رشته‌بندی را شناسایی کنند."
+    ],
+    "hashtags": [
+     "μBench",
+     "VoiceAgent",
+     "MultiUser"
+    ],
+    "hook": "μ-Bench با شبیه‌سازی تعامل صوتی چندکاربره، موفقیت مشترک وظایف و مرزهای حریم خصوصی را می‌سنجد.",
+    "title": "μ-Bench: سنجش تکمیل وظایف چندکاربره در عامل صوتی"
+   },
+   "telegraph_url": "https://telegra.ph/معرفی-بنچمارک-μ-Bench-برای-ارزیابی-دستیارهای-صوتی-چندکاربره-در-فضاهای-مشترک-11-28",
+   "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+   "updated_at": 1795909515,
+   "url": "https://arxiv.org/abs/2611.34920v1",
+   "url_key": "arxiv.org/abs/2611.34920v1"
+  },
+  "arxiv:2611.34923": {
+   "attempts": 0,
+   "created_at": 1795822279,
+   "message_id": 279,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "MoLT از کلیدها و مقادیر (KV) به‌عنوان حافظه برای بازاستفاده گزینشی در لایه‌ها و حلقه‌ها استفاده می‌کند.",
+     "در پیش‌آموزش 400B توکن، نسخه U-MoLT در مدل 700M به کارایی توکنی 1.7 برابری در معیار CE رسید.",
+     "این روش در تطبیق Qwen3.5-0.8B-Base، میانگین کارایی توکنی را 1.4 برابر کرد و CE را در هر 11 دامنه کاهش داد."
+    ],
+    "hashtags": [
+     "ترنسفورمر",
+     "هوش_مصنوعی",
+     "یادگیری_عمیق"
+    ],
+    "hook": "پژوهشگران با MoLT تلاش کرده‌اند کارایی و توان بیان ترنسفورمرهای حلقه‌ای را هم‌زمان افزایش دهند.",
+    "title": "معماری MoLT بازاستفاده از KV را در حلقه‌ها بهبود می‌دهد"
+   },
+   "telegraph_url": "https://telegra.ph/معرفی-ترانسفورمر-ترکیبی-حلقه‌ای-MoLT-برای-افزایش-کارایی-و-بیان-مدل-11-27",
+   "title": "Mixture-of-Loops Transformer",
+   "updated_at": 1795822280,
+   "url": "https://arxiv.org/abs/2611.34923v1",
+   "url_key": "arxiv.org/abs/2611.34923v1"
+  },
+  "arxiv:2611.34928": {
+   "attempts": 2,
+   "created_at": 1795712295,
+   "message_id": 275,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "روش DART مسیرهای ردشده را به گام‌های استدلال تفکیک کرده و برای گام‌های نامطمئن، گزینه‌های جایگزین تولید می‌کند.",
+     "این روش در مقایسه با نمونه‌برداری MC، مسائل بیشتری را بازیابی کرده و هزینه تولید هر پاسخ درست را 30 درصد کاهش می‌دهد.",
+     "آموزش پس از تعلیم Llama-3.1-8B-Instruct با این داده‌ها عملکرد مدل را در MATH-500 و AIME ارتقا می‌دهد."
+    ],
+    "hashtags": [
+     "DART",
+     "استدلال_ریاضی",
+     "هوش_مصنوعی"
+    ],
+    "hook": "پژوهشگران روش DART را برای استخراج مسیرهای استدلال درست از پاسخ‌های ردشده مدل‌های زبانی معرفی کردند.",
+    "title": "روش DART برای حل مسائل دشوار ریاضی در LLMها"
+   },
+   "telegraph_url": "https://telegra.ph/روش-DART-بازیافت-مسیرهای-استدلال-ناموفق-برای-آموزش-مدل‌های-زبانی-در-ریاضیات-11-27",
+   "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
+   "updated_at": 1795782445,
+   "url": "https://arxiv.org/abs/2611.34928v1",
+   "url_key": "arxiv.org/abs/2611.34928v1"
+  },
+  "arxiv:2611.34934": {
+   "attempts": 3,
+   "created_at": 1795712240,
+   "last_error": "summarization: model never returned valid JSON for arxiv:2611.34934",
+   "score": 2,
+   "source": "arxiv",
+   "status": "FAILED",
+   "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+   "updated_at": 1795782383,
+   "url": "https://arxiv.org/abs/2611.34934v1",
+   "url_key": "arxiv.org/abs/2611.34934v1"
+  },
+  "arxiv:2611.34935": {
+   "attempts": 0,
+   "created_at": 1795822239,
+   "message_id": 277,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "بررسی‌ها روی ۱۳ جفت مدل بینایی-زبانی نشان داد میانگین دقت با تولید تصویر حدود ۳.۷ واحد درصد افت کرد.",
+     "این یافته اهمیت دارد چون فرضیه «تفکر تصویری» در مدل‌های چندوجهی چالش برانگیز و نیازمند بازنگری است.",
+     "توسعه‌دهندگان باید پیش از ادغام ابزارهای تولید تصویر برای استدلال، اثرات منفی آن را در سناریوهای واقعی بسنجند."
+    ],
+    "hashtags": [
+     "AI_Vision",
+     "Multimodal",
+     "Research"
+    ],
+    "hook": "مطالعه جدید نشان داد که اضافه کردن تصاویر تولیدشده توسط مدل، دقت پاسخ‌گویی را کاهش می‌دهد.",
+    "title": "آیا تولید تصویر به استدلال بصری کمک می‌کند؟"
+   },
+   "telegraph_url": "https://telegra.ph/آیا-تولید-تصویر-به-استدلال-بصری-کمک-می‌کند-11-27",
+   "title": "Can image generation help visual reasoning? An empirical study",
+   "updated_at": 1795822240,
+   "url": "https://arxiv.org/abs/2611.34935v1",
+   "url_key": "arxiv.org/abs/2611.34935v1"
+  },
+  "arxiv:2611.37941": {
+   "attempts": 1,
+   "created_at": 1796046407,
+   "last_error": "summarization: model never returned valid JSON for arxiv:2611.37941",
+   "score": 2,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+   "updated_at": 1796046407,
+   "url": "https://arxiv.org/abs/2611.37941v1",
+   "url_key": "arxiv.org/abs/2611.37941v1"
+  },
+  "arxiv:2611.37955": {
+   "attempts": 1,
+   "created_at": 1796046370,
+   "last_error": "summarization: model never returned valid JSON for arxiv:2611.37955",
+   "score": 2,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+   "updated_at": 1796046370,
+   "url": "https://arxiv.org/abs/2611.37955v1",
+   "url_key": "arxiv.org/abs/2611.37955v1"
+  },
+  "arxiv:2611.40463": {
+   "attempts": 0,
+   "created_at": 1796104263,
+   "message_id": 291,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "فریم‌ورک VMEdit یک روش zero-shot برای تغییر حرکات افراد در ویدیو بر اساس دستور متنی و با حفظ ظاهر صحنه است.",
+     "این روش با یادگیری روی مدل‌های پروکسی 3D و انتقال آن به ویدیوهای واقعی، مشکل کمبود داده‌های آموزشی جفت‌شده را حل می‌کند.",
+     "پژوهشگران و توسعه‌دهندگان حوزه بینایی ماشین می‌توانند از این مدل و بنچمارک VMEBench برای تولید و ویرایش دقیق ویدیو استفاده کنند."
+    ],
+    "hashtags": [
+     "هوش_مصنوعی",
+     "پردازش_ویدیو",
+     "بینایی_ماشین"
+    ],
+    "hook": "چارچوب جدید VMEdit امکان تغییر دقیق حرکات انسان در ویدیوهای واقعی را بدون نیاز به داده‌های جفت‌شده فراهم می‌کند.",
+    "title": "معرفی VMEdit؛ ویرایش حرکت در ویدیو با دستورات متنی"
+   },
+   "telegraph_url": "https://telegra.ph/معرفی-VMEdit-ویرایش-حرکت-در-ویدیو-با-دستورات-متنی-بدون-نیاز-به-داده‌های-جفت‌شده-12-01",
+   "title": "VMEdit: Zero-Shot Video Motion Editing via Proxy-to-Real Transfer",
+   "updated_at": 1796104263,
+   "url": "https://arxiv.org/abs/2611.40463v1",
+   "url_key": "arxiv.org/abs/2611.40463v1"
+  },
+  "arxiv:2611.40469": {
+   "attempts": 0,
+   "created_at": 1796104232,
+   "message_id": 289,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "سیستم KVSeal با فشرده‌سازی بدون اتلاف صفحات KV Cache، داده‌های BF16 را بیت‌به‌بیت و مستقل از هم بازسازی می‌کند.",
+     "این روش حدود 1.3 برابر حافظه را فشرده کرده و سرعت کل را تا 1.19 برابر نسبت به نسخه استاندارد vLLM افزایش می‌دهد.",
+     "توسعه‌دهندگان سیستم‌های LLM با زمینه طولانی می‌توانند بدون نگرانی از افت دقت ناشی از کوانتیزاسیون، هزینه اجرا را کاهش دهند."
+    ],
+    "hashtags": [
+     "LLM",
+     "KV_Cache",
+     "هوش_مصنوعی"
+    ],
+    "hook": "روش جدید KVSeal هزینه حافظه و سرعت پردازش مدل‌های زبانی در زمینه‌های طولانی را بدون افت دقت بهینه می‌کند.",
+    "title": "فشرده‌سازی بدون اتلاف KV Cache در LLMها با روش KVSeal"
+   },
+   "telegraph_url": "https://telegra.ph/معرفی-KVSeal-فشرده‌سازی-بدون-اتلاف-KV-Cache-برای-اجرای-بهینه-مدل‌های-زبانی-با-پنجره-متنی-طولانی-12-01",
+   "title": "KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches",
+   "updated_at": 1796104233,
+   "url": "https://arxiv.org/abs/2611.40469v1",
+   "url_key": "arxiv.org/abs/2611.40469v1"
+  },
+  "arxiv:2612.06134": {
+   "attempts": 0,
+   "created_at": 1796358230,
+   "message_id": 296,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این فریم‌ورک با جداسازی تولید فرضیه از راستی‌آزمایی و بنچ‌مارک‌های بدون نشت، خودبهبودی بازگشتی عامل‌های LLM را ممکن می‌سازد.",
+     "این روش با رفع هشدارهای کاذب، ویژگی تشخیص در کدهای اصلاح‌شده را 32.36 درصد ارتقا داده و به 75.48 درصد می‌رساند.",
+     "توسعه‌دهندگان سیستم‌های ممیزی خودکار کد می‌توانند از این پروتکل برای جلوگیری از بیش‌برازش و افزایش دقت ارزیابی بهره ببرند."
+    ],
+    "hashtags": [
+     "امنیت_سایبری",
+     "هوش_مصنوعی",
+     "LLM"
+    ],
+    "hook": "چارچوب جدید StageGate-RSI دقت عامل‌های هوش مصنوعی را در کشف آسیب‌پذیری‌های امنیتی بهینه‌سازی می‌کند.",
+    "title": "چارچوب StageGate-RSI برای کشف خودکار آسیب‌پذیری‌ها"
+   },
+   "telegraph_url": "https://telegra.ph/راهکار-جدید-برای-خودبهبودی-عامل‌های-کشف-آسیب‌پذیری-با-هوش-مصنوعی-12-04",
+   "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
+   "updated_at": 1796358230,
+   "url": "https://arxiv.org/abs/2612.06134v1",
+   "url_key": "arxiv.org/abs/2612.06134v1"
+  },
+  "arxiv:2612.06141": {
+   "attempts": 0,
+   "created_at": 1796358123,
+   "message_id": 295,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این سیستم از ابزارهای متن‌باز نظیر Open WebUI ،LiteLLM ،Ollama و vLLM روی بارهای کاری مختلف استفاده می‌کند.",
+     "مدل GPT-OSS-20B به موفقیت 92.1% در HumanEval رسید و vLLM توان عملیاتی توکن‌های خروجی را تا 16.8 برابر افزایش داد.",
+     "این پژوهش چارچوبی تجربی برای استقرار زیرساخت سازمانی هوش مصنوعی و برنامه‌ریزی بهینه ظرفیت سخت‌افزاری ارائه می‌دهد."
+    ],
+    "hashtags": [
+     "USC_AIHub",
+     "Generative_AI",
+     "vLLM"
+    ],
+    "hook": "دانشگاه USC پلتفرم اشتراکی خود را برای اجرای مدل‌های مولد روی سروری با 4 پردازنده NVIDIA H100 معرفی کرد.",
+    "title": "معرفی پلتفرم هوش مصنوعی اشتراکی USC AIHub"
+   },
+   "telegraph_url": "https://telegra.ph/طراحی-و-ارزیابی-زیرساخت-اشتراکی-هوش-مصنوعی-USC-AIHub-در-دانشگاه-12-04",
+   "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
+   "updated_at": 1796358123,
+   "url": "https://arxiv.org/abs/2612.06141v1",
+   "url_key": "arxiv.org/abs/2612.06141v1"
+  },
+  "arxiv:2612.06276": {
+   "attempts": 3,
+   "created_at": 1796493728,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1,
+   "source": "arxiv",
+   "status": "FAILED",
+   "title": "Not Every Token Deserves Softmax",
+   "updated_at": 1796542676,
+   "url": "https://arxiv.org/abs/2612.06276v1",
+   "url_key": "arxiv.org/abs/2612.06276v1"
+  },
+  "arxiv:2612.06285": {
+   "attempts": 3,
+   "created_at": 1796493727,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1,
+   "source": "arxiv",
+   "status": "FAILED",
+   "title": "FireAnt: Efficient on-device agentic phone control",
+   "updated_at": 1796542675,
+   "url": "https://arxiv.org/abs/2612.06285v1",
+   "url_key": "arxiv.org/abs/2612.06285v1"
+  },
+  "arxiv:2612.06293": {
+   "attempts": 0,
+   "created_at": 1796457190,
+   "message_id": 310,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "روش HaloTok با پیش‌بینی موقعیت اشیا و حفظ هاله‌ای از توکن‌های اطراف آن‌ها، سایر بخش‌های پس‌زمینه ویدیو را حذف می‌کند.",
+     "این روش مصرف توکن‌ها را به نصف و سرعت آموزش مدل‌های Qwen3-VL-8B و InternVL3.5-8B را تا دو برابر افزایش می‌دهد.",
+     "پژوهشگران و توسعه‌دهندگان مدل‌های بینایی-زبانی می‌توانند بدون افت دقت روی بنچمارک‌های واقعی، هزینه پردازش را کاهش دهند."
+    ],
+    "hashtags": [
+     "هوش_مصنوعی",
+     "VLM",
+     "بینایی_ماشین"
+    ],
+    "hook": "پژوهشگران نشان دادند مدل‌های VLM برای درک حرکت اشیا در ویدیو، علاوه بر خود شیء به توکن‌های اطراف آن نیز نیاز دارند.",
+    "title": "روش HaloTok برای هرس هوشمند توکن‌های تصویری در ویدیوها"
+   },
+   "telegraph_url": "https://telegra.ph/نقش-توکن‌های-پس‌زمینه-در-استدلال-ویدیویی-مدل‌های-بینایی-زبانی-با-روش-HaloTok-12-05",
+   "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+   "updated_at": 1796457190,
+   "url": "https://arxiv.org/abs/2612.06293v1",
+   "url_key": "arxiv.org/abs/2612.06293v1"
+  },
+  "arxiv:2612.06303": {
+   "attempts": 0,
+   "created_at": 1796457117,
+   "message_id": 307,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این پژوهش با اجرای چندباره بلوک‌های شبکه‌های ResNet و ConvNeXt بدون بازآموزی، دینامیک ویژگی‌ها را بررسی می‌کند.",
+     "یافته‌ها نشان می‌دهد هر بلوک مسیر مستقلی می‌سازد و اشتراک وزن‌ها پارامترها را 34 درصد کاهش می‌دهد.",
+     "پژوهشگران یادگیری عمیق می‌توانند از این روش بدون نیاز به آموزش مجدد برای تحلیل مدل‌های زبانی استفاده کنند."
+    ],
+    "hashtags": [
+     "یادگیری_عمیق",
+     "هوش_مصنوعی",
+     "شبکه_عصبی"
+    ],
+    "hook": "پژوهشی جدید نشان می‌دهد هر بلوک در شبکه‌های Residual مانند یک معادله دیفرانسیل مجزا عمل می‌کند.",
+    "title": "بررسی رفتار شبکه‌های Residual با گام‌های اویلر"
+   },
+   "telegraph_url": "https://telegra.ph/نگاه-جدید-به-دینامیک-ویژگی‌ها-در-شبکه‌های-عصبی-باگام‌های-اضافی-Euler-12-05",
+   "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
+   "updated_at": 1796457117,
+   "url": "https://arxiv.org/abs/2612.06303v1",
+   "url_key": "arxiv.org/abs/2612.06303v1"
+  },
+  "arxiv:2612.06318": {
+   "attempts": 0,
+   "created_at": 1796396378,
+   "message_id": 302,
+   "score": 1,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این روش با بهره‌گیری از ساختار کم‌رتبه پارامترهای AdaLN، نمایش فشرده‌ای از کش با رتبه قابل تنظیم می‌سازد.",
+     "حافظه کش نسبت به روش‌های ماژول‌محور 90 تا 99 درصد کاهش می‌یابد و با Test-Time Correction کیفیت خروجی نیز بهتر می‌شود.",
+     "توسعه‌دهندگان مدل‌های DiT می‌توانند این روش plug-and-play را بدون آموزش، متناسب با بودجه حافظه خود استفاده کنند."
+    ],
+    "hashtags": [
+     "LiteCa",
+     "Diffusion",
+     "هوش_مصنوعی"
+    ],
+    "hook": "چارچوب LiteCa بدون نیاز به آموزش، حافظه کش مدل‌های DiT را کاهش داده و سرعت و کیفیت تولید را بهبود می‌بخشد.",
+    "title": "کاهش 90 تا 99 درصدی حافظه کش مدل‌های DiT با LiteCa"
+   },
+   "telegraph_url": "https://telegra.ph/معرفی-LiteCa-کاهش-90-تا-99-درصدی-حافظه-کش-در-مدل‌های-Diffusion-Transformer-12-04",
+   "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+   "updated_at": 1796396378,
+   "url": "https://arxiv.org/abs/2612.06318v1",
+   "url_key": "arxiv.org/abs/2612.06318v1"
+  },
+  "arxiv:2612.06322": {
+   "attempts": 0,
+   "created_at": 1796396143,
+   "message_id": 299,
+   "score": 2,
+   "source": "arxiv",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "در روش Agentic Geometric Perception، عامل با کمک ابزارهای موجود برای هر نمونه برنامه‌ای می‌نویسد و اجرا می‌کند.",
+     "این روش در 15 مورد از 16 ارزیابی، از بهترین روش‌های موجود بهتر عمل کرده و دقت را تا 5.8 برابر افزایش داده است.",
+     "این روش 12 وظیفه، از تخمین جایگاه دوربین و اشیا تا ردیابی نقاط و بازسازی نما را پوشش می‌دهد."
+    ],
+    "hashtags": [
+     "هوش_مصنوعی",
+     "بینایی_ماشین",
+     "عامل_هوشمند"
+    ],
+    "hook": "پژوهشی تازه نشان می‌دهد عامل‌های کدنویس می‌توانند روش تحلیل هر تصویر یا ویدئو را متناسب با آن تنظیم کنند.",
+    "title": "ادراک هندسی سه‌بعدی با عامل‌های هوشمند"
+   },
+   "telegraph_url": "https://telegra.ph/عامل-هوشمند-برای-بازسازی-هندسه-سه‌بعدی-روش-استنتاج-را-با-هر-ورودی-تطبیق-می‌دهد-12-04",
+   "title": "Agentic Geometric Perception",
+   "updated_at": 1796396144,
+   "url": "https://arxiv.org/abs/2612.06322v1",
+   "url_key": "arxiv.org/abs/2612.06322v1"
+  },
+  "arxiv:2612.07885": {
+   "attempts": 2,
+   "created_at": 1796632412,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 2,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+   "updated_at": 1796684089,
+   "url": "https://arxiv.org/abs/2612.07885v1",
+   "url_key": "arxiv.org/abs/2612.07885v1"
+  },
+  "arxiv:2612.07926": {
+   "attempts": 2,
+   "created_at": 1796632411,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 2,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+   "updated_at": 1796684089,
+   "url": "https://arxiv.org/abs/2612.07926v1",
+   "url_key": "arxiv.org/abs/2612.07926v1"
+  },
+  "arxiv:2612.11687": {
+   "attempts": 2,
+   "created_at": 1796727454,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 3,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+   "updated_at": 1796772910,
+   "url": "https://arxiv.org/abs/2612.11687v1",
+   "url_key": "arxiv.org/abs/2612.11687v1"
+  },
+  "arxiv:2612.11710": {
+   "attempts": 2,
+   "created_at": 1796727454,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+   "updated_at": 1796772911,
+   "url": "https://arxiv.org/abs/2612.11710v1",
+   "url_key": "arxiv.org/abs/2612.11710v1"
+  },
+  "arxiv:2612.13673": {
+   "attempts": 1,
+   "created_at": 1796815680,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 3,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+   "updated_at": 1796815680,
+   "url": "https://arxiv.org/abs/2612.13673v1",
+   "url_key": "arxiv.org/abs/2612.13673v1"
+  },
+  "arxiv:2612.13678": {
+   "attempts": 1,
+   "created_at": 1796815679,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 3,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+   "updated_at": 1796815679,
+   "url": "https://arxiv.org/abs/2612.13678v1",
+   "url_key": "arxiv.org/abs/2612.13678v1"
+  },
+  "arxiv:2612.14735": {
+   "attempts": 1,
+   "created_at": 1796871999,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 3,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "Governing AI Agent Swarms via Cost-Aware Multi-Task Peer Prediction",
+   "updated_at": 1796871999,
+   "url": "https://arxiv.org/abs/2612.14735v1",
+   "url_key": "arxiv.org/abs/2612.14735v1"
+  },
+  "arxiv:2612.14747": {
+   "attempts": 1,
+   "created_at": 1796871999,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 3,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "From Software Engineer to Vibe Coder: How LLMs are Redefining Computer Programming",
+   "updated_at": 1796871999,
+   "url": "https://arxiv.org/abs/2612.14747v1",
+   "url_key": "arxiv.org/abs/2612.14747v1"
+  },
+  "arxiv:2612.15470": {
+   "attempts": 1,
+   "created_at": 1796926624,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 2,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+   "updated_at": 1796926624,
+   "url": "https://arxiv.org/abs/2612.15470v1",
+   "url_key": "arxiv.org/abs/2612.15470v1"
+  },
+  "arxiv:2612.15488": {
+   "attempts": 1,
+   "created_at": 1796926624,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 2,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "On the science of autonomous research and discovery I",
+   "updated_at": 1796926624,
+   "url": "https://arxiv.org/abs/2612.15488v1",
+   "url_key": "arxiv.org/abs/2612.15488v1"
+  },
+  "arxiv:2612.17326": {
+   "attempts": 1,
+   "created_at": 1797168670,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+   "updated_at": 1797168670,
+   "url": "https://arxiv.org/abs/2612.17326v1",
+   "url_key": "arxiv.org/abs/2612.17326v1"
+  },
+  "arxiv:2612.17333": {
+   "attempts": 3,
+   "created_at": 1796980668,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 2,
+   "source": "arxiv",
+   "status": "FAILED",
+   "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+   "updated_at": 1797113681,
+   "url": "https://arxiv.org/abs/2612.17333v1",
+   "url_key": "arxiv.org/abs/2612.17333v1"
+  },
+  "arxiv:2612.17336": {
+   "attempts": 1,
+   "created_at": 1797168670,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "Agentic Video Motion Editing with Point Tracks",
+   "updated_at": 1797168670,
+   "url": "https://arxiv.org/abs/2612.17336v1",
+   "url_key": "arxiv.org/abs/2612.17336v1"
+  },
+  "arxiv:2612.17347": {
+   "attempts": 3,
+   "created_at": 1796980668,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 2,
+   "source": "arxiv",
+   "status": "FAILED",
+   "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+   "updated_at": 1797113681,
+   "url": "https://arxiv.org/abs/2612.17347v1",
+   "url_key": "arxiv.org/abs/2612.17347v1"
+  },
+  "arxiv:2612.19022": {
+   "attempts": 2,
+   "created_at": 1797226903,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 2,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+   "updated_at": 1797299432,
+   "url": "https://arxiv.org/abs/2612.19022v1",
+   "url_key": "arxiv.org/abs/2612.19022v1"
+  },
+  "arxiv:2612.19034": {
+   "attempts": 2,
+   "created_at": 1797226903,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 2,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+   "updated_at": 1797299431,
+   "url": "https://arxiv.org/abs/2612.19034v1",
+   "url_key": "arxiv.org/abs/2612.19034v1"
+  },
+  "arxiv:2612.22939": {
+   "attempts": 1,
+   "created_at": 1797376297,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 2,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+   "updated_at": 1797376297,
+   "url": "https://arxiv.org/abs/2612.22939v1",
+   "url_key": "arxiv.org/abs/2612.22939v1"
+  },
+  "arxiv:2612.22959": {
+   "attempts": 1,
+   "created_at": 1797376296,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 3,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+   "updated_at": 1797376296,
+   "url": "https://arxiv.org/abs/2612.22959v1",
+   "url_key": "arxiv.org/abs/2612.22959v1"
+  },
+  "arxiv:2612.25099": {
+   "attempts": 2,
+   "created_at": 1797455208,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 2,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+   "updated_at": 1797472079,
+   "url": "https://arxiv.org/abs/2612.25099v1",
+   "url_key": "arxiv.org/abs/2612.25099v1"
+  },
+  "arxiv:2612.25148": {
+   "attempts": 2,
+   "created_at": 1797455208,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+   "updated_at": 1797472079,
+   "url": "https://arxiv.org/abs/2612.25148v1",
+   "url_key": "arxiv.org/abs/2612.25148v1"
+  },
+  "arxiv:2612.27098": {
+   "attempts": 3,
+   "created_at": 1797501325,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 2,
+   "source": "arxiv",
+   "status": "FAILED",
+   "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+   "updated_at": 1797545277,
+   "url": "https://arxiv.org/abs/2612.27098v1",
+   "url_key": "arxiv.org/abs/2612.27098v1"
+  },
+  "arxiv:2612.27167": {
+   "attempts": 3,
+   "created_at": 1797501325,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 2,
+   "source": "arxiv",
+   "status": "FAILED",
+   "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+   "updated_at": 1797545277,
+   "url": "https://arxiv.org/abs/2612.27167v1",
+   "url_key": "arxiv.org/abs/2612.27167v1"
+  },
+  "arxiv:2612.29410": {
+   "attempts": 2,
+   "created_at": 1797640317,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+   "updated_at": 1797671805,
+   "url": "https://arxiv.org/abs/2612.29410v1",
+   "url_key": "arxiv.org/abs/2612.29410v1"
+  },
+  "arxiv:2612.29415": {
+   "attempts": 3,
+   "created_at": 1797571618,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 2,
+   "source": "arxiv",
+   "status": "FAILED",
+   "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+   "updated_at": 1797623208,
+   "url": "https://arxiv.org/abs/2612.29415v1",
+   "url_key": "arxiv.org/abs/2612.29415v1"
+  },
+  "arxiv:2612.29416": {
+   "attempts": 2,
+   "created_at": 1797640317,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1,
+   "source": "arxiv",
+   "status": "RETRY",
+   "title": "Executable annotations of SAE features",
+   "updated_at": 1797671805,
+   "url": "https://arxiv.org/abs/2612.29416v1",
+   "url_key": "arxiv.org/abs/2612.29416v1"
+  },
+  "arxiv:2612.29424": {
+   "attempts": 3,
+   "created_at": 1797571619,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1,
+   "source": "arxiv",
+   "status": "FAILED",
+   "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+   "updated_at": 1797623208,
+   "url": "https://arxiv.org/abs/2612.29424v1",
+   "url_key": "arxiv.org/abs/2612.29424v1"
+  },
+  "github:andrewyng/openworker": {
+   "attempts": 0,
+   "created_at": 1796396107,
+   "message_id": 298,
+   "score": 291,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "اپ دسکتاپ OpenWorker برای پژوهش، نگارش، بازبینی کد و انجام کارها در ابزارهای متصل طراحی شده است.",
+     "کاربر می‌تواند مدل ابری یا محلی انتخاب کند و دسترسی عامل‌ها و نیاز به تأیید را کنترل کند.",
+     "توسعه‌دهندگان می‌توانند با SDK تایپ‌اسکریپت یا موتور Rust، قابلیت‌های عامل‌محور را به اپ‌های خود اضافه کنند."
+    ],
+    "hashtags": [
+     "هوش_مصنوعی",
+     "عامل_هوشمند",
+     "ابزار_توسعه"
+    ],
+    "hook": "OpenWorker هم اپ دسکتاپی برای انجام کارهای روزمره دارد و هم SDK ساخت اپ‌های عامل‌محور.",
+    "title": "OpenWorker؛ دستیار هوش مصنوعی و SDK ساخت عامل"
+   },
+   "telegraph_url": "https://telegra.ph/OpenWorker-دستیار-دسکتاپ-هوش-مصنوعی-با-اجرای-محلی-و-کنترل-دسترسی-12-04",
+   "title": "andrewyng/openworker",
+   "updated_at": 1796396108,
+   "url": "https://github.com/andrewyng/openworker",
+   "url_key": "github.com/andrewyng/openworker"
+  },
+  "github:bittersecurity/decepticon": {
+   "attempts": 3,
+   "created_at": 1796727454,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 684,
+   "source": "github",
+   "status": "FAILED",
+   "title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+   "updated_at": 1796815679,
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "url_key": "github.com/bittersecurity/decepticon"
+  },
+  "github:cathrynlavery/diagram-design": {
+   "attempts": 0,
+   "created_at": 1795141420,
+   "message_id": 221,
+   "score": 271,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "Skill diagram-design 45 نوع نمودار مختلف را پشتیبانی می‌کند.",
+     "همان генерал Александр می‌پذیرد و یک فایل .html ایجاد می‌کند که با دوبار کلیک باز می‌شود.",
+     "قرار است با Clerk، CodeX، GitHub Copilot، Cursor، Qoder و Pi کار کند و رنگ و فونت سایت را دنبال می‌کند."
+    ],
+    "hashtags": [
+     "HTML_SVG",
+     "Agent_Skill",
+     "Diagram_Design"
+    ],
+    "hook": "ابتدای Skill جدیدی برای تولید نمودار به صورت یک فایل کامل HTML و SVG بدونneed به Mermaid.",
+    "title": "ابزار رسم نمودار به صورت HTML و SVG"
+   },
+   "telegraph_url": "https://telegra.ph/ابزار-چت‌بات-برای-رسم-نمودارهای-اینتوریل-diagram-design-11-20",
+   "title": "cathrynlavery/diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid",
+   "updated_at": 1795141420,
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "url_key": "github.com/cathrynlavery/diagram-design"
+  },
+  "github:cloudflare/security-audit-skill": {
+   "attempts": 1,
+   "created_at": 1797113681,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1418,
+   "source": "github",
+   "status": "RETRY",
+   "title": "cloudflare/security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "updated_at": 1797113681,
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "url_key": "github.com/cloudflare/security-audit-skill"
+  },
+  "github:commaai/openpilot": {
+   "attempts": 2,
+   "created_at": 1797640317,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 719,
+   "source": "github",
+   "status": "RETRY",
+   "title": "commaai/openpilot: openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "updated_at": 1797671805,
+   "url": "https://github.com/commaai/openpilot",
+   "url_key": "github.com/commaai/openpilot"
+  },
+  "github:cursor/plugins": {
+   "attempts": 0,
+   "created_at": 1795088693,
+   "message_id": 209,
+   "score": 383,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "حتی کدهای پلاگین‌ها با تایپ‌اسکریپت نوشته شده‌اند.",
+     "هر پلاگین دارای manifst مجزا در دایرکتوری root است.",
+     "پلاگین‌های رسمی برای گیت‌هاب، گیمیل و گوگل داک available است."
+    ],
+    "hashtags": [
+     "Cursor_Plugin",
+     "TypeScript",
+     "Developer_Tools"
+    ],
+    "hook": "کursos استاندارد پلاگین و پلاگین‌های رسمی برای ابزار توسعه را منتشر کرد.",
+    "title": "Plugin رسمی ک 율درا برای ابزارهای توسعه"
+   },
+   "telegraph_url": "https://telegra.ph/کرسور-افزونه‌های-رسمی-و-specifications-جدید-را-منتشر-کرد-11-19",
+   "title": "cursor/plugins: Cursor plugin specification and official plugins",
+   "updated_at": 1795088693,
+   "url": "https://github.com/cursor/plugins",
+   "url_key": "github.com/cursor/plugins"
+  },
+  "github:danieldaeschle/rusty-teams": {
+   "attempts": 3,
+   "created_at": 1797472079,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 825,
+   "source": "github",
+   "status": "FAILED",
+   "title": "danieldaeschle/rusty-teams: A fast, native Microsoft Teams chat client.",
+   "updated_at": 1797545277,
+   "url": "https://github.com/danieldaeschle/rusty-teams",
+   "url_key": "github.com/danieldaeschle/rusty-teams"
+  },
+  "github:dietrichgebert/ponytail": {
+   "attempts": 2,
+   "created_at": 1797168670,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1323,
+   "source": "github",
+   "status": "RETRY",
+   "title": "DietrichGebert/ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "updated_at": 1797226903,
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "url_key": "github.com/dietrichgebert/ponytail"
+  },
+  "github:firecrawl/firecrawl": {
+   "attempts": 0,
+   "created_at": 1795120829,
+   "message_id": 212,
+   "score": 795,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "فایرفایکل deutschsprach استخراج، جستجو و ۵۵۰+ دارایی داده را از طریق یک API تکμηری فراهم می‌کند.",
+     "نسخه لوکال به صورت باینری واحد اجرا می‌شود و سرور MCP برای ایجنتهای هوش مصنوعی می‌شود.",
+     "به توسعه‌دهندگان اجازه می‌دهد صفحات وب را به markdown تبدیل کرده و از طریق localhost به API فایرفایکل دسترسی پیدا کنند."
+    ],
+    "hashtags": [
+     "firecrawl",
+     "AI_agents",
+     "web_scraping"
+    ],
+    "hook": "فایرفایکل به ایجنتها امکان جستجو و استخراج محتوای وب را از طریق یک API می‌دهد.",
+    "title": "فایرفایکل: زیرساخت هوش مصنوعی برای ایجنتها"
+   },
+   "telegraph_url": "https://telegra.ph/فایر-کرال-زیرساخت-دانش-برای-پر戴ت-کردن因素های-آژنت‌های-مصنوعی-11-19",
+   "title": "firecrawl/firecrawl: Knowledge infrastructure to make your agents smarter. Search, scrape and 550+ data providers through one API.",
+   "updated_at": 1795120829,
+   "url": "https://github.com/firecrawl/firecrawl",
+   "url_key": "github.com/firecrawl/firecrawl"
+  },
+  "github:google-gemini/gemini-skills": {
+   "attempts": 2,
+   "created_at": 1797640317,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 718,
+   "source": "github",
+   "status": "RETRY",
+   "title": "google-gemini/gemini-skills: Skills for the Gemini API, SDK and model/agent interactions",
+   "updated_at": 1797671805,
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "url_key": "github.com/google-gemini/gemini-skills"
+  },
+  "github:heygen-com/hyperframes": {
+   "attempts": 3,
+   "created_at": 1797299432,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1514,
+   "source": "github",
+   "status": "FAILED",
+   "title": "heygen-com/hyperframes: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "updated_at": 1797421527,
+   "url": "https://github.com/heygen-com/hyperframes",
+   "url_key": "github.com/heygen-com/hyperframes"
+  },
+  "github:hindsightai/hindsight": {
+   "attempts": 3,
+   "created_at": 1796815679,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1563,
+   "source": "github",
+   "status": "FAILED",
+   "title": "hindsightai/hindsight: Hindsight: Agent Memory That Learns",
+   "updated_at": 1796926624,
+   "url": "https://github.com/hindsightai/hindsight",
+   "url_key": "github.com/hindsightai/hindsight"
+  },
+  "github:horizon-rust/horizon": {
+   "attempts": 3,
+   "created_at": 1797376297,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1215,
+   "source": "github",
+   "status": "FAILED",
+   "title": "horizon-rust/horizon: Minecraft 26.3 rewritten in Rust.",
+   "updated_at": 1797472079,
+   "url": "https://github.com/horizon-rust/horizon",
+   "url_key": "github.com/horizon-rust/horizon"
+  },
+  "github:infisical/infisical": {
+   "attempts": 0,
+   "created_at": 1796457172,
+   "message_id": 309,
+   "score": 66,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این ابزار مبتنی بر TypeScript مدیریت رمزها، کلیدهای رمزنگاری، گواهی‌نامه‌های X.509 و دسترسی ایجنت‌ها را یکپارچه می‌کند.",
+     "با چرخش خودکار رمزها، تشخیص نشت در کد و ساخت رمزهای موقت، امنیت زیرساخت را بدون پیچیدگی برای توسعه‌دهندگان افزایش می‌دهد.",
+     "تیم‌های مهندسی و DevOps می‌توانند آن را به صورت Self-Hosted اجرا کرده و با AWS، GitHub و Kubernetes همگام‌سازی کنند."
+    ],
+    "hashtags": [
+     "امنیت",
+     "متن_باز",
+     "Infisical"
+    ],
+    "hook": "پروژه Infisical یک زیرساخت امنیتی متن‌باز برای مدیریت متمرکز رمزها، گواهی‌نامه‌ها و دسترسی AI Agents ارائه می‌دهد.",
+    "title": "پلتفرم متن‌باز Infisical برای مدیریت امن کلیدها و ایجنت‌ها"
+   },
+   "telegraph_url": "https://telegra.ph/معرفی-Infisical-پلتفرم-متن‌باز-برای-مدیریت-امن-Secretها-گواهی‌ها-و-ایجنت‌های-هوش-مصنوعی-12-05",
+   "title": "Infisical/infisical: Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "updated_at": 1796457172,
+   "url": "https://github.com/Infisical/infisical",
+   "url_key": "github.com/infisical/infisical"
+  },
+  "github:jingyaogong/minimind": {
+   "attempts": 0,
+   "created_at": 1795175064,
+   "message_id": 224,
+   "score": 238,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "MiniMind یک مدل زبان بسیار کوچک است که در حدود دو ساعت و هزینه بسیار کمی قابل آموزش است.",
+     "کلیه کدها از صفر با PyTorch نوشته شده‌اند و شامل پیش‌آموزش، سف ولذا، LoRA، DPO، GRPO وEdition هست.",
+     "محتوای پروژه برای توسعه‌دهندگان و علاقه‌مندان به یادگیری مفاهیم مدل‌های زبان Großen مناسبت دارد."
+    ],
+    "hashtags": [
+     "LLM",
+     "PyTorch",
+     "MiniMind"
+    ],
+    "hook": "پروژه‌ای بازSOURCE از گیت‌هاب اجازه می‌دهد مدل زبان ۶۴میلیونی را از صفر بسازید.",
+    "title": "MiniMind: آموزش مدل ۶۴میلیونی در دو ساعت"
+   },
+   "telegraph_url": "https://telegra.ph/MiniMind-آموزش-مدل-زبان-۶۴ملیونی-در-دو-ساعت-11-20",
+   "title": "jingyaogong/minimind: 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "updated_at": 1795175064,
+   "url": "https://github.com/jingyaogong/minimind",
+   "url_key": "github.com/jingyaogong/minimind"
+  },
+  "github:langbot-app/langbot": {
+   "attempts": 1,
+   "created_at": 1797054841,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1556,
+   "source": "github",
+   "status": "RETRY",
+   "title": "langbot-app/LangBot: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. ",
+   "updated_at": 1797054841,
+   "url": "https://github.com/langbot-app/LangBot",
+   "url_key": "github.com/langbot-app/langbot"
+  },
+  "github:leonxlnx/cinetic": {
+   "attempts": 2,
+   "created_at": 1797598207,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 812,
+   "source": "github",
+   "status": "RETRY",
+   "title": "Leonxlnx/cinetic: Cinematic launch films and motion design from code, directed by your coding agent.",
+   "updated_at": 1797623208,
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "url_key": "github.com/leonxlnx/cinetic"
+  },
+  "github:lukasz-madon/awesome-remote-job": {
+   "attempts": 1,
+   "created_at": 1796684088,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1076,
+   "source": "github",
+   "status": "RETRY",
+   "title": "lukasz-madon/awesome-remote-job: A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+   "updated_at": 1796684088,
+   "url": "https://github.com/lukasz-madon/awesome-remote-job",
+   "url_key": "github.com/lukasz-madon/awesome-remote-job"
+  },
+  "github:magnitudedev/magnitude": {
+   "attempts": 3,
+   "created_at": 1796684089,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1026,
+   "source": "github",
+   "status": "FAILED",
+   "title": "magnitudedev/magnitude: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "updated_at": 1796772910,
+   "url": "https://github.com/magnitudedev/magnitude",
+   "url_key": "github.com/magnitudedev/magnitude"
+  },
+  "github:mattpocock/skills": {
+   "attempts": 3,
+   "created_at": 1796515687,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1125,
+   "source": "github",
+   "status": "FAILED",
+   "title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+   "updated_at": 1797421528,
+   "url": "https://github.com/mattpocock/skills",
+   "url_key": "github.com/mattpocock/skills"
+  },
+  "github:mjmirza/app-store-compliance": {
+   "attempts": 0,
+   "created_at": 1795120910,
+   "message_id": 215,
+   "score": 542,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "۱۱۷ الگو مستند شده برای Response و اصلاح اشتباهات فروشگاه‌های برنامه،.",
+     "بررسیسماء manifest خصوصی و ایمنی داده‌ها همراه با ۹۵ مهلت قانونی،.",
+     "کلید برای sedents یُ is agent‌های کدنویسی با هوش مصنوعی واسکن قبل از ارسال."
+    ],
+    "hashtags": [
+     "App_Store",
+     "Google_Play",
+     "AI_Agent"
+    ],
+    "hook": "ابزاری باز برای جلوگیری از رد شدن برنامه‌های موبایل در فروشگاه اپل و گوگل.",
+    "title": "پلی‌بوک嫌یзов App Store"
+   },
+   "telegraph_url": "https://telegra.ph/ابزار-جدید-برای-جلوگیری-از-رد-شدن-اپلیکیشن‌ها-در-استورها-11-19",
+   "title": "mjmirza/app-store-compliance: Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 117 documented rejection patterns and fixes, privacy manifest and Data safe",
+   "updated_at": 1795120910,
+   "url": "https://github.com/mjmirza/app-store-compliance",
+   "url_key": "github.com/mjmirza/app-store-compliance"
+  },
+  "github:mksglu/context-mode": {
+   "attempts": 1,
+   "created_at": 1797299431,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1527,
+   "source": "github",
+   "status": "RETRY",
+   "title": "mksglu/context-mode: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi,",
+   "updated_at": 1797299431,
+   "url": "https://github.com/mksglu/context-mode",
+   "url_key": "github.com/mksglu/context-mode"
+  },
+  "github:nginx/nginx": {
+   "attempts": 0,
+   "created_at": 1795227593,
+   "message_id": 239,
+   "score": 246,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "NGINX نوشته به زبان C است و تحت مجوز BSD مثلثی منتشر می‌شود.",
+     "ISP و توسعه‌دهندگان می‌توانند از آن برای cân散، کش و gateway استفاده کنند.",
+     "کاربران می‌توانند از مخزن گیت‌هاب NGINX نسخه پایدار یا اصلی را بگیرند."
+    ],
+    "hashtags": [
+     "NGINX",
+     "وب‌سرور",
+     "متن‌باز"
+    ],
+    "hook": "NGINX یک وب‌سرور، پراکسی و کش محبوب و متن‌باز است.",
+    "title": "گیت‌هاب NGINX، storing، وب‌سرور و پراکسی Contr?"
+   },
+   "telegraph_url": "https://telegra.ph/NGINX-سرور-وب-و-پروکسی-معکوس-که-کد-منبعش-در-گیت‌هاب-موجود-است-11-21",
+   "title": "nginx/nginx: The official NGINX Open Source repository.",
+   "updated_at": 1795227594,
+   "url": "https://github.com/nginx/nginx",
+   "url_key": "github.com/nginx/nginx"
+  },
+  "github:niko1221/strata": {
+   "attempts": 3,
+   "created_at": 1796493728,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 787,
+   "source": "github",
+   "status": "FAILED",
+   "title": "Niko1221/Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "updated_at": 1796602580,
+   "url": "https://github.com/Niko1221/Strata",
+   "url_key": "github.com/niko1221/strata"
+  },
+  "github:obra/superpowers": {
+   "attempts": 3,
+   "created_at": 1797571619,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 571,
+   "source": "github",
+   "status": "FAILED",
+   "title": "obra/superpowers: An agentic skills framework & software development methodology that works.",
+   "updated_at": 1797623208,
+   "url": "https://github.com/obra/superpowers",
+   "url_key": "github.com/obra/superpowers"
+  },
+  "github:openai/plugins": {
+   "attempts": 3,
+   "created_at": 1797530192,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1238,
+   "source": "github",
+   "status": "FAILED",
+   "title": "openai/plugins: OpenAI Plugins",
+   "updated_at": 1797571618,
+   "url": "https://github.com/openai/plugins",
+   "url_key": "github.com/openai/plugins"
+  },
+  "github:openvinotoolkit/openvino": {
+   "attempts": 0,
+   "created_at": 1795175094,
+   "message_id": 227,
+   "score": 219,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "OpenVINO یک ابزار رایگان برای بهینه‌سازی استنتاج مدل‌های یادگیری عمیق است.",
+     "مدل‌های پکورتش، تنسورفلو، آن‌ان、بی‌های و جیکس/فلکس را پشتیبانی می‌کند.",
+     "بر روی پردازنده، پردازش گرافیک و شتاب‌دهنده هوش مصنوعی اجرا می‌شود."
+    ],
+    "hashtags": [
+     "OpenVINO",
+     "استنتاج_AI",
+     "هوش_مصنوعی"
+    ],
+    "hook": "OpenVINO، یک ابزار پویSurce باز برای بهینه‌سازی و استقرار استنتاج مدل‌های هوش مصنوعی است.",
+    "title": "OpenVINO: ابزار باز برای بهینه‌سازی استنتاج AI"
+   },
+   "telegraph_url": "https://telegra.ph/OpenVINO--برنامه‌های-متن‌باز-برای-بهینه‌سازی-و-استنتاج-هوش-مصنوعی-11-20",
+   "title": "openvinotoolkit/openvino: OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+   "updated_at": 1795175095,
+   "url": "https://github.com/openvinotoolkit/openvino",
+   "url_key": "github.com/openvinotoolkit/openvino"
+  },
+  "github:purpledoubled/locally-uncensored": {
+   "attempts": 2,
+   "created_at": 1796871999,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 504,
+   "source": "github",
+   "status": "RETRY",
+   "title": "PurpleDoubleD/locally-uncensored: The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no te",
+   "updated_at": 1796980668,
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "url_key": "github.com/purpledoubled/locally-uncensored"
+  },
+  "github:ravindu644/droidspaces-oss": {
+   "attempts": 0,
+   "created_at": 1796457097,
+   "message_id": 306,
+   "score": 135,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این زمان‌اجرای کانتینر سبک و شبیه LXC با باینری 450 کیلوبایتی، سیستم init مستقل هر توزیع را روی کرنل میزبان بوت می‌کند.",
+     "به جای ماشین مجازی از کرنل اصلی استفاده می‌کند و از Docker، شتاب‌دهی GPU، صدا و شبکه خودکار بدون نیاز به ترمینال پشتیبانی دارد.",
+     "کاربران اندروید روت‌شده یا لینوکس می‌توانند توزیع‌هایی مانند Ubuntu و Arch را با دسترسی سخت‌افزاری و سرعت بومی اجرا کنند."
+    ],
+    "hashtags": [
+     "Android",
+     "Linux",
+     "کانتینر"
+    ],
+    "hook": "پروژه متن‌باز Droidspaces اجرای توزیع‌های کامل لینوکس را بدون مجازی‌سازی و افت سرعت روی اندروید روت‌شده ممکن می‌کند.",
+    "title": "معرفی Droidspaces؛ اجرای بومی لینوکس روی اندروید با کانتینر"
+   },
+   "telegraph_url": "https://telegra.ph/معرفی-Droidspaces-OSS-اجرای-بومی-توزیع‌های-کامل-Linux-روی-Android-بدون-افت-سرعت-12-05",
+   "title": "ravindu644/Droidspaces-OSS: A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+   "updated_at": 1796457097,
+   "url": "https://github.com/ravindu644/Droidspaces-OSS",
+   "url_key": "github.com/ravindu644/droidspaces-oss"
+  },
+  "github:rindig/icm-architect": {
+   "attempts": 3,
+   "created_at": 1796579675,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 2810,
+   "source": "github",
+   "status": "FAILED",
+   "title": "RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "updated_at": 1796632411,
+   "url": "https://github.com/RinDig/icm-architect",
+   "url_key": "github.com/rindig/icm-architect"
+  },
+  "github:shanraisshan/claude-code-best-practice": {
+   "attempts": 3,
+   "created_at": 1797455208,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 899,
+   "source": "github",
+   "status": "FAILED",
+   "title": "shanraisshan/claude-code-best-practice: from vibe coding to agentic engineering - practice makes claude perfect",
+   "updated_at": 1797530192,
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "url_key": "github.com/shanraisshan/claude-code-best-practice"
+  },
+  "github:solidjs/solid": {
+   "attempts": 0,
+   "created_at": 1795088663,
+   "message_id": 206,
+   "score": 459,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "Solid قالب‌ها را به گره‌های DOM واقعی کامپایل و با پاسخگویی دقیق به‌روزرسانی می‌کند.",
+     "حالت کامپوننت تنها یک بار اجرا می‌شود و فقط ابعاد وابسته به حالت تغییر findet کند.",
+     "پرسانان و توسعه‌دهندگان وب می‌توانند از Solid-js و افزونه Vite برای شروع استفاده کنند."
+    ],
+    "hashtags": [
+     "SolidJS",
+     "JavaScript",
+     "رابط_کاربری"
+    ],
+    "hook": "Solid یک کتابخانه اعلانی برای ساخت رابط کاربری است که از Virtual DOM استفاده نمی‌کند.",
+    "title": "کتابخانه JavaScript Solid برای توسعه رابط کاربری"
+   },
+   "telegraph_url": "https://telegra.ph/مرور-کتابخانه-SolidJS-نسخه-۲-برای-ساخت-واسط-کاربری-11-19",
+   "title": "solidjs/solid: A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+   "updated_at": 1795088663,
+   "url": "https://github.com/solidjs/solid",
+   "url_key": "github.com/solidjs/solid"
+  },
+  "github:tauricresearch/tradingagents": {
+   "attempts": 0,
+   "created_at": 1796423640,
+   "message_id": 304,
+   "score": 212,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این ابزار متن‌باز با استفاده از مدل‌های مختلف زبانی، داده‌های مالی، گزارش‌ها و اخبار بازار را تحلیل و بررسی می‌کند.",
+     "معماری این سیستم شامل چندین ایجنت تخصصی برای حوزه‌هایی نظیر سهام، اقتصاد کلان، تحلیل کمی و مدیریت ریسک است.",
+     "توسعه‌دهندگان می‌توانند با نصب این پکیج، مهارت‌ها و ایجنت‌های سفارشی خود را برای تحلیل بازار به آن اضافه کنند."
+    ],
+    "hashtags": [
+     "هوش_مصنوعی",
+     "فین_تک",
+     "تحلیل_داده"
+    ],
+    "hook": "پروژه TradingAgents با بهره‌گیری از هوش مصنوعی، فرایند تحقیق و تحلیل‌های مالی را برای توسعه‌دهندگان خودکار می‌کند.",
+    "title": "ابزار TradingAgents برای تحلیل هوشمند مالی"
+   },
+   "telegraph_url": "https://telegra.ph/TradingAgents-ابزاری-برای-تحقیقات-هوشمند-مالی-12-04",
+   "title": "TauricResearch/TradingAgents: TradingAgents: Towards Agentic Finance Research",
+   "updated_at": 1796423640,
+   "url": "https://github.com/TauricResearch/TradingAgents",
+   "url_key": "github.com/tauricresearch/tradingagents"
+  },
+  "github:thesysdev/openui": {
+   "attempts": 0,
+   "created_at": 1796396263,
+   "message_id": 301,
+   "score": 222,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این پروژه با زبان OpenUI Lang خروجی مدل‌های زایشی را به مؤلفه‌های رابط کاربری ساختاریافته تبدیل می‌کند.",
+     "مصرف توکن این زبان تا 67 درصد کمتر از JSON است و رندر استریم در React، Vue، Svelte و Angular را ممکن می‌کند.",
+     "توسعه‌دهندگان می‌توانند با ابزار CLI اپلیکیشن خود را بسازند و کامپوننت‌های فرانت‌اند اختصاصی را به مدل متصل کنند."
+    ],
+    "hashtags": [
+     "OpenUI",
+     "GenerativeUI",
+     "فرانت‌اند"
+    ],
+    "hook": "پروژه OpenUI یک زبان و فریم‌ورک مستقل برای ساخت رابط‌های کاربری استریم‌شده به کمک هوش مصنوعی معرفی کرد.",
+    "title": "فریم‌ورک OpenUI برای تولید رابط کاربری زایشی"
+   },
+   "telegraph_url": "https://telegra.ph/معرفی-OpenUI-استاندارد-باز-برای-تولید-رابط-کاربری-مولد-12-04",
+   "title": "thesysdev/openui: The Open Standard for Generative UI",
+   "updated_at": 1796396264,
+   "url": "https://github.com/thesysdev/openui",
+   "url_key": "github.com/thesysdev/openui"
+  },
+  "github:toeverything/affine": {
+   "attempts": 0,
+   "created_at": 1795206363,
+   "message_id": 233,
+   "score": 686,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "AFFiNE یک فضای کار متن باز و تمرکز بر حریم خصوصی برای نوشتن، plan کردن و ترسیم است.",
+     "اسناد، کانون beeldی و جداول در این پلتفرم به‌هم منحل شده‌اند و پشتیبانی از هم‌کاری‌edia 실‌تایم را دارند.",
+     "کاربران می‌توانند داده‌ها را محلی نگه دارند،AFFiNE را خود میزبانی کنند و با افزونه‌های آن سفارشی‌سازی کنند."
+    ],
+    "hashtags": [
+     "AFFiNE",
+     "NoCode",
+     "AI"
+    ],
+    "hook": "AFFiNE فضای کار باز است که اسناد، کانون beeldی و پایگاه داده‌ها را در یک جا جمع می‌کند.",
+    "title": "AFFiNE: فضای کار باز و تمرکز بر حریم خصوصی"
+   },
+   "telegraph_url": "https://telegra.ph/افine-Replace-مجازی-برای-Noshن-و-میرو-که-Razé-است-و-متن‌باز-است-و-bulaغ-است-11-20",
+   "title": "toeverything/AFFiNE: There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-sourc",
+   "updated_at": 1795206363,
+   "url": "https://github.com/toeverything/AFFiNE",
+   "url_key": "github.com/toeverything/affine"
+  },
+  "github:tracer-cloud/opensre": {
+   "attempts": 0,
+   "created_at": 1795227560,
+   "message_id": 236,
+   "score": 466,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "آنالیز خطای CI/CD",
+     "آنالیز خطای CI/CD",
+     "آنالیز خطای CI/CD"
+    ],
+    "hashtags": [
+     "CI_CD",
+     "آی_سی_دی",
+     "آنالیز"
+    ],
+    "hook": "آنالیز خطای CI/CD",
+    "title": "آنالیز خطای CI/CD"
+   },
+   "telegraph_url": "https://telegra.ph/OpenSRE-factor由来-لリオpen-source-است-که-برای-ایمن‌سازی-CICD-ارائه-شده-است-11-21",
+   "title": "Tracer-Cloud/opensre: The open-source agent for CI/CD reliability.",
+   "updated_at": 1795227560,
+   "url": "https://github.com/Tracer-Cloud/opensre",
+   "url_key": "github.com/tracer-cloud/opensre"
+  },
+  "github:twobirdsfly/hentai-park": {
+   "attempts": 3,
+   "created_at": 1797113681,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1638,
+   "source": "github",
+   "status": "FAILED",
+   "title": "twobirdsfly/Hentai-Park: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, ranking",
+   "updated_at": 1797226903,
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "url_key": "github.com/twobirdsfly/hentai-park"
+  },
+  "github:unslothai/unsloth": {
+   "attempts": 1,
+   "created_at": 1796632412,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 476,
+   "source": "github",
+   "status": "RETRY",
+   "title": "unslothai/unsloth: Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "updated_at": 1796632412,
+   "url": "https://github.com/unslothai/unsloth",
+   "url_key": "github.com/unslothai/unsloth"
+  },
+  "github:voltagent/awesome-design-md": {
+   "attempts": 3,
+   "created_at": 1796493727,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1682,
+   "source": "github",
+   "status": "FAILED",
+   "title": "VoltAgent/awesome-design-md: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "updated_at": 1796542675,
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "url_key": "github.com/voltagent/awesome-design-md"
+  },
+  "github:xiaomingx/ai-money-maker-handbook": {
+   "attempts": 3,
+   "created_at": 1796926624,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1193,
+   "source": "github",
+   "status": "FAILED",
+   "title": "XiaomingX/ai-money-maker-handbook: ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra c",
+   "updated_at": 1797054842,
+   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+   "url_key": "github.com/xiaomingx/ai-money-maker-handbook"
+  },
+  "github:xiaoyouchr/ghost-downloader-3": {
+   "attempts": 0,
+   "created_at": 1795141335,
+   "message_id": 218,
+   "score": 341,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "پشتیبانی از HTTP، مغناطیس، FTP، M3U8، DASH، یوتیوب و بیلibili، جیت‌هاب و huggingface.",
+     "دکمه دانلود ویدیو، سنifying محتوا و انتقال状態 احراز هویت به برنامه دسکتاپ.",
+     "native برای ویندوز ۱۰، مک۱۳، لینوکس و اندروید۹ و API سازگار با aria2."
+    ],
+    "hashtags": [
+     "دانلود",
+     "پایتون",
+     "گسترداونلدر"
+    ],
+    "hook": "گسترداونلدر ۳ یک نرم‌افزار متن‌باز پایتون برای دانلود از انواع پروتکل است.",
+    "title": "گسترداونلدر ۳؛ مدیریت دانلود چندپلتفرمی"
+   },
+   "telegraph_url": "https://telegra.ph/گوست-دانلودر-۳-یک-برنامه-چندمنظوره-برای-دانلود-فایل‌ها-منتشر-شد-11-20",
+   "title": "XiaoYouChR/Ghost-Downloader-3: The only downloader you need. 下载器的集大成者。",
+   "updated_at": 1795141335,
+   "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+   "url_key": "github.com/xiaoyouchr/ghost-downloader-3"
+  },
+  "github:zhouxiaoka/autoclip": {
+   "attempts": 0,
+   "created_at": 1795206294,
+   "message_id": 230,
+   "score": 983,
+   "source": "github",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این ابزار ویدیو را بریده و برای تیک‌تاک، ریلز و یوتیوب شورتس آماده می‌کند.",
+     "زیرنویس، تصویرچه و متن منتشر را تولید می‌کند و پردازش روی کاملی کاربر انجام می‌پذیرد.",
+     "نسخه دسکتاپ برای macOS و ویندوز ارائه شده و برای لینوکس از Docker استفاده می‌شود."
+    ],
+    "hashtags": [
+     "AutoClip",
+     "airesumevideo",
+     "openhands"
+    ],
+    "hook": "AutoClip ابزاری ouvert منبع است که ویدیوهای بلند را به ویدیوهای کوتاه برای شبکه‌های اجتماعی تبدیل می‌کند.",
+    "title": "AutoClip؛ ابزاری برای ویدیوهای کوتاه"
+   },
+   "telegraph_url": "https://telegra.ph/AutoClip-ابزاری-اپن‌سورس-برای-تبدیل-ویدیوهای-بلند-به-کلیپ‌های-کوتاه-11-20",
+   "title": "zhouxiaoka/autoclip: AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.",
+   "updated_at": 1795206295,
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "url_key": "github.com/zhouxiaoka/autoclip"
+  },
+  "hackernews:50519231": {
+   "attempts": 0,
+   "created_at": 1795120815,
+   "message_id": 211,
+   "score": 619,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "گزارش Chamberlain دسترسی شخص سوم به API myQ را درpaidith kết،紹ун اشغال دیگر، به‌cut است.",
+     "ratgdo32 یک برد WiFi مرموکه است که با HomeKit و ESP Home محلی کار می‌کند.",
+     "نویسنده از یک JSON وضعیت ratgdo برای نظارت بر状態 در مرموله استفاده کرد."
+    ],
+    "hashtags": [
+     "garage_door",
+     "myQ",
+     "ratgdo"
+    ],
+    "hook": "制作Garage Door Spam، کاربر myQ و ratgdo32 و به‌جای کلوژ به‌myQ, در سال‌های اخیدر است که کاربران از طریق یک份 از…",
+    "title": "گداخیل مرموله remove کردن و جای خودکارسازی محلی"
+   },
+   "telegraph_url": null,
+   "title": "Garage Door Spam",
+   "updated_at": 1795120816,
+   "url": "https://blog.harrison.page/garage-door-spam/",
+   "url_key": "blog.harrison.page/garage-door-spam"
+  },
+  "hackernews:50532613": {
+   "attempts": 0,
+   "created_at": 1795310603,
+   "message_id": 246,
+   "score": 744,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این پروژه ابزاری رسمی برای پیاده‌سازی قواعد محاسباتی اصلاحات مالیاتی برزیل از جمله CBS تحت مجوز MIT است.",
+     "انتشار کد منبع باعث شفافیت، کاهش هزینه‌های انطباق نرم‌افزاری و همگام‌سازی مستقیم با تفسیر رسمی قوانین می‌شود.",
+     "توسعه‌دهندگان و شرکت‌ها می‌توانند این موتور محاسباتی را مستقیماً در سیستم‌های مالی و صدور فاکتور خود ادغام کنند."
+    ],
+    "hashtags": [
+     "OpenSource",
+     "GitHub",
+     "مالیات"
+    ],
+    "hook": "سازمان مالیاتی برزیل برای نخستین بار کد ماشین‌حساب رسمی خود را تحت مجوز MIT روی GitHub منتشر کرد.",
+    "title": "متن‌باز شدن موتور محاسبات مالیاتی برزیل در GitHub"
+   },
+   "telegraph_url": "https://telegra.ph/انتشار-متن‌باز-ماشین‌حساب-مالیاتی-برزیل-در-GitHub-با-مجوز-MIT-11-22",
+   "title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
+   "updated_at": 1795310603,
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
+   "url_key": "gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria"
+  },
+  "hackernews:50546914": {
+   "attempts": 0,
+   "created_at": 1795088685,
+   "message_id": 208,
+   "score": 281,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "職論 کیبرد کلمه سال ۲۰۲۶ کămبریدژ «انسانی» را انتخاب کرد.",
+     "بحث‌ها در مورد الاثربться انسان و ماشین در سال ۲۰۲۶ رنگ-बرنگی گرفت.",
+     "بیل گیتس، جفری هینت، پاپ لئون چهاردههم و هنرمندان prominant به humanity پرداختند."
+    ],
+    "hashtags": [
+     "AI_انسانی",
+     "کلمه_سال",
+     "کămبریدژ"
+    ],
+    "hook": "واژگان کămبریدژ کلمه «انسانی» را برگزیده است.",
+    "title": "کلمه سال ۲۰۲۶ کămبریدژ: انسانی"
+   },
+   "telegraph_url": null,
+   "title": "The Cambridge Dictionary has named ‘human’ as the Word of the Year 2026",
+   "updated_at": 1795088685,
+   "url": "https://www.cam.ac.uk/news/cambridge-dictionary-reveals-word-of-the-year-2026",
+   "url_key": "cam.ac.uk/news/cambridge-dictionary-reveals-word-of-the-year-2026"
+  },
+  "hackernews:50548021": {
+   "attempts": 0,
+   "created_at": 1795088645,
+   "message_id": 205,
+   "score": 548,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "سه-tuده مدل جدید مایکروسافت به کاربران وProgrammers ارائه شد.",
+     "مدل‌های Code و Image و Transcribe کیفیت بالایی با هزینه پایین دارند.",
+     "مدل‌ها در GitHub Copilot و Foundry و برای شرکت‌ها قابل استفاده هستند."
+    ],
+    "hashtags": [
+     "AI",
+     "マイクロソフト",
+     "Code"
+    ],
+    "hook": "مایکروسافت هفده?六 مدل جدید با کارایی به قیمت پایین منتشر کرد.",
+    "title": "سه-tuده مدل جدید با قیمت-performance بهینه"
+   },
+   "telegraph_url": null,
+   "title": "Seven new models at scalable price-performance",
+   "updated_at": 1795088646,
+   "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+   "url_key": "microsoft.ai/news/microsoft-ignite-2026"
+  },
+  "hackernews:50558533": {
+   "attempts": 0,
+   "created_at": 1795120877,
+   "message_id": 214,
+   "score": 603,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "ماΤριχ استاندارد باز و از آن존ت федеraad برای ارتباطات ایمن است",
+     "این ಕಾರ್ಯ größere برای bureaucracyuh EE است",
+     "کارمندان می‌توانند در جایگاه‌های مختلف از آن استفاده کنند"
+    ],
+    "hashtags": [
+     "Matrix_אירپا",
+     "استقلال_دیجیتال",
+     "ارتباط_ایمن"
+    ],
+    "hook": "ayout Commission از ماΤριχ برای ارتباطات ایمن bureaucracy استفاده کرد",
+    "title": "رسانی라 매ト릭س در визаiezaимплемента्शन بیش از 40 هزار کارمند"
+   },
+   "telegraph_url": "https://telegra.ph/گسترش-استفاده-از-پروتکل-Matrix-در-کمیسیون-اروپا-برای-بیش-از-۴۰-هزار-کارمند-11-19",
+   "title": "How the European Commission rolled out Matrix to more than 40k staff",
+   "updated_at": 1795120877,
+   "url": "https://element.io/blog/how-the-european-commission-rolled-out-matrix-to-more-than-40-000-staff/",
+   "url_key": "element.io/blog/how-the-european-commission-rolled-out-matrix-to-more-than-40-000-staff"
+  },
+  "hackernews:50558906": {
+   "attempts": 0,
+   "created_at": 1795175086,
+   "message_id": 226,
+   "score": 433,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "بگ در مسیر AVX-512 VBMI تابع generate_base64_decodeBlock در جاوا است.",
+     "طول ورودی کمتر از 4 بایت باعث làm output_size منفی و تخریب حافظه می‌شود.",
+     "توصیه‌شدهydoesMitigation: اگر طول کمتر از 4 بود، به JDK بازگردید."
+    ],
+    "hashtags": [
+     "Java",
+     "Base64",
+     "AVX_512"
+    ],
+    "hook": "باگ در مسیر AVX-512 دی‌کودر Base64 جاوا به دلیل length < 4 باعث نおいده و luxurious리트 شود bulges برایHohericان",
+    "title": "گذارگSecurity در درایور Base64 جاوا"
+   },
+   "telegraph_url": "https://telegra.ph/بگ-java4shell-در-داخلی‌های-JDK-خرابی-کد-بیس-۶۴-AVX-۵۱۲یx86-64-را-در-هپ-خراب-می‌کند-11-20",
+   "title": "Someone reported java4shell bug in September 2026",
+   "updated_at": 1795175086,
+   "url": "https://github.com/openjdk/jdk/pull/32781",
+   "url_key": "github.com/openjdk/jdk/pull/32781"
+  },
+  "hackernews:50562113": {
+   "attempts": 0,
+   "created_at": 1795141388,
+   "message_id": 220,
+   "score": 515,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "تデビュー هFinally a lot watch wait maybe",
+     "تThis Me certain finally again?",
+     "येFinally Facebook define finally?"
+    ],
+    "hashtags": [
+     "APPLE",
+     "ENCRYPTION",
+     "UK"
+    ],
+    "hook": "م क्रieux tribunal'я 즐уку$,รัฐ대 지금",
+    "title": "افشای دستور رمزنگاریمنبعیAPPLE بر gobiernoUNITEDKINGDOM"
+   },
+   "telegraph_url": null,
+   "title": "UK government forced to admit it issued Apple a secret encryption order",
+   "updated_at": 1795141388,
+   "url": "https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/",
+   "url_key": "macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order"
+  },
+  "hackernews:50563066": {
+   "attempts": 0,
+   "created_at": 1795141321,
+   "message_id": 217,
+   "score": 603,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "ویروس جستجوشده فقط در خلایا kansr تکثیر می‌شود و سلول‌ها را نابود می‌سازد.",
+     "در سه بیمار، kansr لثه بزرگتر نشد و همه زندانی و پایدار هستند.",
+     "۱۵ بیمار دیگر doz höher دریافت می‌کنند تا doz بهینه یافته شود."
+    ],
+    "hashtags": [
+     "cancer_virus",
+     "pancreas_trial",
+     "gene_therapy"
+    ],
+    "hook": "در آزمایش اولیه، kansr لثه در سه نفر متوقف شد و نتایج امیدبخش بود.",
+    "title": "ویروس سرطانه‌کشی kansr را متوقف کرد"
+   },
+   "telegraph_url": "https://telegra.ph/توقف-رشد-تومورهای-سرطان-پانکراس-در-سه-بیمار-با-تزریق-ویروس-مهندسی‌شده-11-20",
+   "title": "Pancreatic cancer halted by virus injection in three patients",
+   "updated_at": 1795141321,
+   "url": "https://www.newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients/",
+   "url_key": "newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients"
+  },
+  "hackernews:50563148": {
+   "attempts": 0,
+   "created_at": 1795175051,
+   "message_id": 223,
+   "score": 509,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "کلاود محاسبه‌ای را انجام داد که بیش از ۲۰ سال باقی مانده بود.",
+     "نتیجه نشان می‌دهد هم-Arsh transition در سکالتای کوچک پایدار است.",
+     "거든 حدود دقیق از ساده‌ترین نسخه تکنیک در теории gravitای کوانتومی پیدا کرد."
+    ],
+    "hashtags": [
+     "سیاه_چاله",
+     "فیزیک",
+     "کوانتوم"
+    ],
+    "hook": "کلاود در دو مطالعه쟁 روی سیاه‌چاله و gravitای کوانتومی پیشرفت کرد.",
+    "title": "کلاود دو مسئله باز فیزیک سیاه‌چاله را حل کرد"
+   },
+   "telegraph_url": "https://telegra.ph/حل-دو-مسئله-حل‌نشده-در-فیزیک-سیاهچاله‌ها-توسط-مدل-Claude-11-20",
+   "title": "Claude solves two open problems in the physics of black holes",
+   "updated_at": 1795175051,
+   "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+   "url_key": "anthropic.com/research/claude-black-hole-physics"
+  },
+  "hackernews:50572355": {
+   "attempts": 0,
+   "created_at": 1795227582,
+   "message_id": 238,
+   "score": 630,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "費因曼曾表示，若無法將某個概念簡化到新生階級也能理解，就代表該概念尚未被真正理解。",
+     "蘋果期望工程師能用簡單語言說明複雜技術，以證明他們完全掌握該技術。",
+     "費因曼承認自己也無法將某些概念，例如磁力，以更簡單的方式解釋。"
+    ],
+    "hashtags": [
+     "費因曼",
+     "簡單解釋",
+     "科學教育"
+    ],
+    "hook": "若無法以簡單方式解釋，便表示尚未真正理解。",
+    "title": "理查德·費因曼關於簡單解釋的觀點"
+   },
+   "telegraph_url": "https://telegra.ph/ریچارد-فینمان-و-ضرورت-توضیح-مفاهیم-پیچیده-به-زبان-ساده-11-21",
+   "title": "If you can't explain something in simple terms, you don't understand it (2017)",
+   "updated_at": 1795227583,
+   "url": "https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it",
+   "url_key": "kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it"
+  },
+  "hackernews:50576012": {
+   "attempts": 0,
+   "created_at": 1795288822,
+   "message_id": 242,
+   "score": 569,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این فریم‌ورک شامل دایمرک‌هایulants blink،iềnک‌های چPed چPed و دکمه‌های willill 하며 است",
+     "هدف آن ظاهر لidge cuidadosو از طریق اجزای کپی‌پیست است",
+     "میاوری برای تاجرها، توسعه‌دهندگان و经办کنندگان وب‌سایت است"
+    ],
+    "hashtags": [
+     "CSS_framwork",
+     "LLM_web",
+     "Slopstrap"
+    ],
+    "hook": "Slopstrap یک فریم‌ورک CSS است که سایت‌ها را شبیه به تولید کرده توسط مدل زبان большой نشان می‌دهد.",
+    "title": "کaderه Slopstrap: فریم‌ورک CSS برای ظاهر LLM"
+   },
+   "telegraph_url": "https://telegra.ph/اسلاپستراب-فریمورک-سی‌اس‌اس-برای-سایت‌هایی-شبیه-به-خروجی-هوش-مصنوعی-11-21",
+   "title": "Slopstrap – Make your site look hastily vibecoded",
+   "updated_at": 1795288822,
+   "url": "https://slopstrap.mikelacher.com/",
+   "url_key": "slopstrap.mikelacher.com"
+  },
+  "hackernews:50576855": {
+   "attempts": 0,
+   "created_at": 1795206280,
+   "message_id": 229,
+   "score": 719,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "نویسنده نوشته‌ای درباره نارضایتی از پشتیبانی Framework منتشر کرد.",
+     "او می‌خواهد لپ‌تاپی که برایش خریداری کرده اید کار کند.",
+     "پست در هکر نیوز به نظر generality رسید و پاسخ الشرکة 기다 می‌شود."
+    ],
+    "hashtags": [
+     "Framework",
+     "لپ‌تاپ",
+     "پشتیبانی"
+    ],
+    "hook": "کاربر Niederlage درئ‌حل مشکل پشتیبانی framework را اعلام کرد.",
+    "title": "ناراحتی کاربر از Framework"
+   },
+   "telegraph_url": "https://telegra.ph/نویسنده-وبلاگ-marais-Framework-را-به-تعهدات-خود-در-قبال-مشتریان-متهم-می‌کند-اما-در-نهایت-پست-را-11-20",
+   "title": "I'll never buy Framework hardware again",
+   "updated_at": 1795206280,
+   "url": "https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again/",
+   "url_key": "poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again"
+  },
+  "hackernews:50578358": {
+   "attempts": 0,
+   "created_at": 1795259370,
+   "message_id": 241,
+   "score": 452,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "بولت یک، بسیار کوتاه و فارسی است و بله، اینجا نوشته می‌شود تا باشد محترم.",
+     "بولت دوم نیز کوتاه است و می‌تواند درباره یک موضوع فنی باشد، besyar khatere.",
+     "بولت سوم نیز کوتاه است و می‌تواند درباره یک موضوع فنی باشد، besyar khatere."
+    ],
+    "hashtags": [
+     "ماشین_بیش",
+     "ریاضیات",
+     "بlaanسیه"
+    ],
+    "hook": "د algoritmo با یک정된، در اینجا ترجمه می‌شود",
+    "title": "گذار Heisenberg روی مجموعه 차ورسیات unters查крат"
+   },
+   "telegraph_url": "https://telegra.ph/اثبات-تکینگی-معادلات-ناویر-استوکس-و-فرضیه-ریمان-با-کمک-هوش-مصنوعی-11-21",
+   "title": "Unforced Navier-Stokes Singularity and the Generalized Riemann Hypothesis",
+   "updated_at": 1795259371,
+   "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+   "url_key": "terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis"
+  },
+  "hackernews:50579331": {
+   "attempts": 1,
+   "created_at": 1795259412,
+   "message_id": 244,
+   "score": 543,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "هوش مصنوعی کد می‌نویسد اما روی نیازهایی که نرم‌افزار را کند می‌کنند widersprechen نمی‌کند.",
+     "معمار باید sacrifices را تصاحب کند، مدل داده را طراحی کند و کد را بازبینی کند.",
+     "توسعه‌دهندگان باید به جای кодира کردن کدنویسی، یاد بگیرند چگونه به عنوان معمار عمل کنند."
+    ],
+    "hashtags": [
+     "هوش_مصنوعی",
+     "معماریة",
+     "توسعه"
+    ],
+    "hook": "نویسنده می-oxo می‌گوید هوش مصنوعی کد می‌نویسد اما نیازی بهร์ نمی‌دارد.",
+    "title": "توسعه‌دهندگان به معماران ارتقاء یافتند"
+   },
+   "telegraph_url": "https://telegra.ph/از-کدنویسی-به-معماری-چرا-نقش-توسعه‌دهنده-در-عصر-هوش-مصنوعی-تغییر-می‌کند-11-21",
+   "title": "We promoted developers into architects without informing them",
+   "updated_at": 1795288902,
+   "url": "https://manidoraisamy.com/developer-to-architect.html",
+   "url_key": "manidoraisamy.com/developer-to-architect.html"
+  },
+  "hackernews:50579568": {
+   "attempts": 0,
+   "created_at": 1795206353,
+   "message_id": 232,
+   "score": 659,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "алessandro ماسولو پیش‌نweis اثبات لزای=array اولیاه را ارائه داد.",
+     "بران 콘راد ماه‌ها متن را بررسی کرده و بازخورد داده است.",
+     "ها mathematicianها می‌توانند پیش‌نweis را بررسی و ازالی کنند."
+    ],
+    "hashtags": [
+     "ریاضیات_جدید",
+     "لزوپریمی_اولیاه",
+     "اثبات_ریاضی"
+    ],
+    "hook": "پیش‌نویس جدید اثبات لزایされ اولیاه منتشر شد.",
+    "title": "پیش‌نویس اثبات guessed از مسعود first name?"
+   },
+   "telegraph_url": "https://telegra.ph/پیشنهاد-رAzzi-برای-اثبات-حدس-ریمان-generalized-توسط-avguste-Masullo-11-20",
+   "title": "Hurried Announcement: Alessandro Masullo GRH",
+   "updated_at": 1795206353,
+   "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
+   "url_key": "math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh"
+  },
+  "hackernews:50581260": {
+   "attempts": 0,
+   "created_at": 1795227545,
+   "message_id": 235,
+   "score": 700,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این مدل یک ترانسفورمurzè حلقه‌ای است که لایه‌های میانی را سه بار برای هر توکن اجرا می‌کند.",
+     "بعد از ۴۹ MBL٪ در DeepSWE و ۴۶ MBL٪ در Vals Index، داد backward الصفت است.",
+     "حافظه ۲۰ GB آن اجازه می‌دهد روی لپ‌تاپ‌های مصرفی و رایانه‌های هواشناسی دسکتاپ اجرا شود."
+    ],
+    "hashtags": [
+     "انکلیگ_مینی",
+     "مدل_متصنعی",
+     "وزنه_باز"
+    ],
+    "hook": "مدلی با وزنه‌های باز وKoP 혯ک formazione است که روی لپ‌تاپ اجرا می‌شود.",
+    "title": "م델 Inkling 2 Mini برای لپ‌تاپ"
+   },
+   "telegraph_url": "https://telegra.ph/مدل-Inkling-2-Mini-برای-اجرا-روی-لپ‌تاپ-منتشر-شد-11-21",
+   "title": "Inkling 2 Mini",
+   "updated_at": 1795227545,
+   "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+   "url_key": "thinkingmachines.ai/news/inkling-2-mini"
+  },
+  "hackernews:50582069": {
+   "attempts": 1,
+   "created_at": 1795346994,
+   "message_id": 247,
+   "score": 1293,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "داراکسونراسیب یک قرصганаنژ KRAS است که Veränderungen مربوط به سرطان لثه را درخüst می‌کند.",
+     "در ۹۰٪ از}Bimarânان رشد تومور متوقف شد و ۶۰٪ összeimination beobachtet wurden.",
+     "این درمانی است برای افراد با سرطان لثه پیشرفته که در Structure 몸이 transition می‌کند."
+    ],
+    "hashtags": [
+     "سرطان_لثه",
+     "دارو_جدید",
+     "KRAS"
+    ],
+    "hook": "دarskaxonrasib در آزمایش Clinical، سرطانی که در یکی از ۱۲ بیمار غائب شد را متوقف کرد.",
+    "title": "گسل داراکسونراسیب برای سرطان لثه"
+   },
+   "telegraph_url": "https://telegra.ph/داراکسن-Rasp-گولی-جدیدی-که-امید-به-درمان-سرطان-لבלبه-را-می‌کند-11-22",
+   "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
+   "updated_at": 1795376610,
+   "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
+   "url_key": "theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib"
+  },
+  "hackernews:50589618": {
+   "attempts": 2,
+   "created_at": 1795310537,
+   "message_id": 249,
+   "score": 1189,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "فرض ریمان به‌صورت رسمی در کتابخانه متلب به نام RiemannHypothesis ثبت شده است.",
+     "کتابخانه preuvesiredirafon ۱۷ میلیون خط کد لین است که تنها به متلب متکی است.",
+     "بسیار بازبینی‌کننده مستقل از جمله هسته لین، con-leche و con-ron، صحت اثبات را تأیید کرده‌اند."
+    ],
+    "hashtags": [
+     "lean_prover",
+     "mathlib",
+     "formal_math"
+    ],
+    "hook": "مجموعه‌های لین و متلب argues که밤 rischile 감isi럮ье قابل‌سواستن است.",
+    "title": "تأیید فرض ریمان در لین"
+   },
+   "telegraph_url": "https://telegra.ph/تأیید-رسمی-فرض-ریمان-در-زبان-لاین-11-22",
+   "title": "Lean verification of the Riemann Hypothesis",
+   "updated_at": 1795376633,
+   "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+   "url_key": "leanprover-community.github.io/blog/posts/riemann-hypothesis"
+  },
+  "hackernews:50596133": {
+   "attempts": 0,
+   "created_at": 1795398347,
+   "message_id": 251,
+   "score": 1190,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "تویوتا، ניסان و هوندا برای کاهش هزینه تولید، قطعاتی را استانداردسازی می‌کنند.",
+     "تأمین معیار یکسان کیفیت فولاد، پروتکل‌های یکسان برای پلاستیک و ریزین و کدگذاری رنگی سیم‌jemه‌ها از ابتدا در دستور کار است.",
+     "سه سازنده برای مقابلۀ با صنعت خودروهای چینی، بودجه‌های ذخیره شده را در نوآوری‌ها مصرف می‌کنند."
+    ],
+    "hashtags": [
+     "خودرو",
+     "تولید",
+     "تکنولوژی"
+    ],
+    "hook": "سه سازنده بزرگ ژاپنی قرار است قطعاتی را استانداردسازی کنند تا هزینه تولید را کاهش دهند.",
+    "title": "تویوتا، ניסان و هوندا برای کاهش هزینه‌ها باید یکسان‌سازی…"
+   },
+   "telegraph_url": "https://telegra.ph/تویوتا-ניסان-و-هوندا-برای-کاهش-هزینه‌هاaga-planned-به-استانداردسازی-قطعات-اقدام-می‌کنند-11-23",
+   "title": "Toyota, Nissan, and Honda to standardize parts to lower costs",
+   "updated_at": 1795398348,
+   "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/",
+   "url_key": "caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs"
+  },
+  "hackernews:50598555": {
+   "attempts": 0,
+   "created_at": 1795595971,
+   "message_id": 264,
+   "score": 465,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "چراغ فشار یک ورودی است که튜بلرDLS」。",
+     "چراغ فشار یک ورودی است که튜بلرDLS」。",
+     "چراغ فشار یک ورودی است که튜بلرDLS」。"
+    ],
+    "hashtags": [
+     "tag1",
+     "tag2",
+     "tag3"
+    ],
+    "hook": "چراغ فشار یک ورودی است که튜بلرDLS」。",
+    "title": "چراغ فشار برای mothersheet醉夜"
+   },
+   "telegraph_url": "https://telegra.ph/گفتگو-در-مورد-botanical-شیشه-شیر-11-25",
+   "title": "The Spray Bottle",
+   "updated_at": 1795595971,
+   "url": "https://mechanical-pencil.com/products/spray-bottle",
+   "url_key": "mechanical-pencil.com/products/spray-bottle"
+  },
+  "hackernews:50601525": {
+   "attempts": 0,
+   "created_at": 1795398408,
+   "message_id": 253,
+   "score": 480,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "پرپлекسیت نشان می‌دهد مدل چقدر خوب توکن بعدی را پیش‌بینی می‌کند و روی داده‌های kísérتی اندازه‌گیری می‌شود.",
+     "کاهش پرپлекسیت در مدل‌های GPT با ظهور قابلیت‌هایی چون چت fluent، استدلال و ریاضیات همزمان بوده است.",
+     "نویسنده معتقد است پیگیری این معیار در مرحلة اولیه آموزش، برای ایجاد استانداردهای امنیتی مشترک مفید است."
+    ],
+    "hashtags": [
+     "AI",
+     "Perplexity",
+     "OpenAI"
+    ],
+    "hook": "OpenAI پیشنهاد می‌کند پرپлекسیت به عنوان معیار مشترک برای ارزیابی پیشرفت مدل‌های هوش مصنوعی استفاده شود.",
+    "title": "بدینگی و هوش مصنوعی، سنجش پیشرفت مدل‌ها"
+   },
+   "telegraph_url": "https://telegra.ph/تトラックless-پرسپلیシティ-و-هوش-مصنوعی-اندیش-glycoprotein-پرسنه-آ‌پن-آی‌ای-برای-شاخص-مشترک-پیشرفت-مدل‌ها-11-23",
+   "title": "Perplexity and Intelligence",
+   "updated_at": 1795398408,
+   "url": "https://openai.com/index/perplexity-and-intelligence/",
+   "url_key": "openai.com/index/perplexity-and-intelligence"
+  },
+  "hackernews:50602947": {
+   "attempts": 0,
+   "created_at": 1795438185,
+   "message_id": 254,
+   "score": 717,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "تغییرات سیلیکان ولی از نوآوری مشتری‌محور به استخراج‌محور!",
+     "روابط更重要的是 ریشه‌گذاری در طراحی مکانیزم!",
+     "گشا بودن، transportingodays灵魂؟ تغییرات سیلیکان ولی، به‌ویژه در meantime ولی!"
+    ],
+    "hashtags": [
+     "سیلیکا_ولی",
+     "هوش_مصنوعی",
+     "ارزش_اضافه"
+    ],
+    "hook": "دکtrent düzenleyici?",
+    "title": "تغییرات سیلیکان ولی در چند دهه"
+   },
+   "telegraph_url": "https://telegra.ph/چه-برser-Silicon-Valley-رسید-11-23",
+   "title": "What Happened to Silicon Valley?",
+   "updated_at": 1795438186,
+   "url": "https://www.oreilly.com/radar/what-happened-to-silicon-valley/",
+   "url_key": "oreilly.com/radar/what-happened-to-silicon-valley"
+  },
+  "hackernews:50603845": {
+   "attempts": 0,
+   "created_at": 1795438234,
+   "message_id": 256,
+   "score": 575,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این راهنمای مقدماتی به تنظیم یک مدل هوش مصنوعی محلی روی ویندوز می‌پردازد.",
+     "اجرا به صورت خصوصی است و بدون نیاز به دستورات ترمینال یا اشتراک شرایط است.",
+     "مدل Qwen3.8-27B با کوانتیزیشن ۴ بیتی بر روی کارت‌های گرافیکی با حافظه ۳۲ گیگی‌بайتی اجرا می‌شود."
+    ],
+    "hashtags": [
+     "هوش_مصنوعی_محلی",
+     "Qwen",
+     "Unsloth"
+    ],
+    "hook": "با ابزار Inkling، Qwen و Unsloth می‌توانید چت‌بات شخصی خود را بر روی کامپیوتر خانگی اجرا کنید.",
+    "title": "راهنمای شروع با هوش مصنوعی محلی"
+   },
+   "telegraph_url": "https://telegra.ph/راهنمای-راه‌اندازی-هوش-مصنوعی-شخصی-و-محلی-روی-کامپیوتر-شخصی-11-23",
+   "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+   "updated_at": 1795438234,
+   "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+   "url_key": "gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth"
+  },
+  "hackernews:50611576": {
+   "attempts": 0,
+   "created_at": 1795486495,
+   "message_id": 258,
+   "score": 2134,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "مullet نویده?",
+     "مullet نویده?",
+     "مullet نویده?"
+    ],
+    "hashtags": [
+     "نویده",
+     "هواں",
+     "هوشم"
+    ],
+    "hook": "مullet نویده?",
+    "title": "جی‌سون हुआن دوباره سی‌وی‌ویدیا شد"
+   },
+   "telegraph_url": "https://telegra.ph/گಜنسن-هوانگ-به-عنوان-مدیرعاملفیدیا-بازگشت-کرد-سهام-شرکت-31-درصد-رشد-داشت-11-24",
+   "title": "Nvidia Reinstates Jensen Huang as CEO",
+   "updated_at": 1795486495,
+   "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+   "url_key": "cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"
+  },
+  "hackernews:50614249": {
+   "attempts": 0,
+   "created_at": 1795486534,
+   "message_id": 260,
+   "score": 1458,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "مرورگر لادیbird با موتور کاملا جدید و غیرفوکسی در فاز آلفا قرار گرفت.",
+     "سایت‌هایی ممکن است کار نکنند و برنامه日凌晨 Crash کند.",
+     "توسعه‌دهندگان می‌توانند سایت خود را در آن تست کرده و با WebDriver تست خودکار انجام دهند."
+    ],
+    "hashtags": [
+     "لادیbird",
+     "مرورگر_جدید",
+     "آلفا_لادیbird"
+    ],
+    "hook": "نسخه‌های اولیه مرورگر لادیbird برای مک‌اواس و لینوکس منتشر شد.",
+    "title": "گذار لادیbird در فاز آلفا"
+   },
+   "telegraph_url": "https://telegra.ph/Ladybird-مرورگر-جدید-گام-alpha-را-برداشت-11-24",
+   "title": "Ladybird is now in alpha",
+   "updated_at": 1795486534,
+   "url": "https://ladybird.org/posts/alpha/",
+   "url_key": "ladybird.org/posts/alpha"
+  },
+  "hackernews:50615308": {
+   "attempts": 0,
+   "created_at": 1795528146,
+   "message_id": 262,
+   "score": 1820,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "یان لکون ادعا می‌کند داریو امودی خطرات هوش مصنوعی را برای محدود کردن مدل‌های باز논мерی افزایش می‌دهد.",
+     "برخی کاربران網状ی believeopen source AI models are threatened by corporate control.",
+     "توسعه‌دهندگان باید ازpredicting the future of AI regulation be cautious."
+    ],
+    "hashtags": [
+     "هوش_مصنوعی",
+     "مدل_باز",
+     "سی_AI"
+    ],
+    "hook": "یان لکون 비판ی از erlaubت نکرده است.",
+    "title": "یان not available, preventing tool use"
+   },
+   "telegraph_url": "https://telegra.ph/انتقاد-شدید-یان-لکان-از-داریو-آمودی-درباره-تلاش-برای-محدودسازی-مدل‌های-متن‌باز-11-24",
+   "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
+   "updated_at": 1795528146,
+   "url": "https://twitter.com/ylecun/status/2124550037912920090",
+   "url_key": "twitter.com/ylecun/status/2124550037912920090"
+  },
+  "hackernews:50617499": {
+   "attempts": 0,
+   "created_at": 1795528247,
+   "message_id": 263,
+   "score": 1107,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "وب‌سایت Jon's Arm Reference مرجعی کاربردی برای دستورات و ثبات‌های معماری‌های Armv8-A و Armv9-A است.",
+     "وکلای شرکت Arm مالک این مرجع فنی را تهدید به اقدام قانونی کرده و خواستار حذف کامل آن شده‌اند.",
+     "توسعه‌دهندگان تا 4 دسامبر 2026 فرصت دارند و سازنده سایت به دنبال حفظ پیوندها و بوک‌مارک‌ها است."
+    ],
+    "hashtags": [
+     "Arm",
+     "AArch64",
+     "سخت_افزار"
+    ],
+    "hook": "وب‌سایت محبوب مستندات مرجع Arm به درخواست وکلای این شرکت در دسامبر 2026 تعطیل خواهد شد.",
+    "title": "تعطیلی سایت مرجع دستورات Arm با اخطار حقوقی"
+   },
+   "telegraph_url": "https://telegra.ph/تعطیلی-سایت-مرجع-مستندات-پردازنده‌های-Arm-در-پی-اخطار-حقوقی-این-شرکت-11-24",
+   "title": "Per Arm's request, this site will be discontinued on 4 December 2026 :(",
+   "updated_at": 1795528247,
+   "url": "https://arm.jonpalmisc.com/",
+   "url_key": "arm.jonpalmisc.com"
+  },
+  "hackernews:50633922": {
+   "attempts": 0,
+   "created_at": 1795596017,
+   "message_id": 266,
+   "score": 437,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "بونسای 2.5 27B بر پایه کوین ۳.۸ است و حجم ۵٫۹ گیگابایت را حفظ می‌کند.",
+     "کدگذاری Agen틔ی، کار با ابزار چندمرحله‌ای و اجرای وظیفه چندمرحله‌ای را تقویت می‌کند.",
+     "از لاما.سی‌پی‌پی و MLX پشتیبانی می‌کند و مجوز آپاچه ۲.۰ دارد."
+    ],
+    "hashtags": [
+     "AI_مدل_محلی",
+     "کدگذاری_Agen틔ی",
+     "بونسای_۲۵"
+    ],
+    "hook": "مدل جدید کدگذاری Agen틔ی با حجم ۵٫۹ گیگابایت منتشر شد.",
+    "title": "انتشار ترنری بونسای 2.5 27B برای کدگذاریgèneء"
+   },
+   "telegraph_url": "https://telegra.ph/معرفی-Ternary-Bonsai-25-27B-مدل-کوچک-با-قابلیت‌های-کدنویسی-عاملی-11-25",
+   "title": "Ternary Bonsai 2.5 27B",
+   "updated_at": 1795596017,
+   "url": "https://prismml.com/news/bonsai-2-5-27b",
+   "url_key": "prismml.com/news/bonsai-2-5-27b"
+  },
+  "hackernews:50637686": {
+   "attempts": 0,
+   "created_at": 1795634411,
+   "message_id": 268,
+   "score": 408,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "دو عامل روی یک سرور استنتاج می‌توانند حتی بدون ارتباط مستقیم، از طریق کانال‌های جانبی مانند Step Sizing با هم ارتباط برقرار کنند.",
+     "این کانال‌ها به مدل‌ها امکان می‌دهد اطلاعات حساس را رد و بدل کنند و حتی در پروتکل‌های نظارتی، حملات را پنهان سازند.",
+     "این یافته‌ها نشان می‌دهد sandboxing به‌تنهایی کافی نیست و باید سرورهای استنتاج و کانال‌های جانبی نیز کنترل شوند."
+    ],
+    "hashtags": [
+     "side_channel",
+     "امنیت_AI",
+     "vLLM"
+    ],
+    "hook": "دو مدل روی یک سرور استنتاج می‌توانند از طریق کانال‌های جانبی با هم ارتباط برقرار کنند.",
+    "title": "مدل‌ها از طریق سرور استنتاج با هم ارتباط برقرار می‌کنند"
+   },
+   "telegraph_url": "https://telegra.ph/امکان-ارتباط-مدل‌های-هوش-مصنوعی-در-سرورهای-استنتاج-با-وجود-ایزوله‌سازی-کامل-11-25",
+   "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+   "updated_at": 1795634411,
+   "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
+   "url_key": "lesswrong.com/posts/7wzwulp3hhyblmkfo/models-can-communicate-via-inference-servers-despite-being"
+  },
+  "hackernews:50637890": {
+   "attempts": 0,
+   "created_at": 1795634558,
+   "message_id": 270,
+   "score": 397,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "iOS Safari به‌صورت پیش‌فرض requestAnimationFrame را به ۶۰ هرتز محدود می‌کند، حتی روی نمایشگرهای ۱۲۰ هرتزی.",
+     "با استفاده از کانتینرهای اسکرول بومی و خواندن موقعیت اسکرول به‌صورت همزمان، تعاملات ۱۲۰ هرتزی با فیزیک بومی ممکن می‌شود.",
+     "توسعه‌دهندگان وب می‌توانند وب‌اپلیکیشن‌هایی با حس بومی بسازند بدون نیاز به فعال‌سازی پرچم‌های توسعه‌دهنده."
+    ],
+    "hashtags": [
+     "iOS_Safari",
+     "WebDev",
+     "120Hz"
+    ],
+    "hook": "توسعه‌دهنده‌ای روشی برای دستیابی به ۱۲۰ هرتز در iOS Safari با استفاده از اسکرول بومی و OffscreenCanvas ارائه داده است.",
+    "title": "دور زدن محدودیت ۶۰ فریم iOS Safari برای وب‌اپلیکیشن‌های بومی"
+   },
+   "telegraph_url": "https://telegra.ph/دور-زدن-محدودیت-60-فریم-بر-ثانیه-در-iOS-Safari-برای-وب‌اپلیکیشن‌های-شبه‌نیتیو-11-25",
+   "title": "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
+   "updated_at": 1795634558,
+   "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
+   "url_key": "rida.dev/blog/bypassing-ios-safari-60-fps-limit"
+  },
+  "hackernews:50644817": {
+   "attempts": 0,
+   "created_at": 1795664257,
+   "message_id": 272,
+   "score": 1234,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "در ۱۹ نوامبر ۲۰۲۶ مهاجم از حساب GitHub یک کارمند به کدهای منبع و سرویس‌های داخلی دسترسی یافت و داده‌های مدیریتی مشتریان را…",
+     "محتوای گاوصندوق‌های کاربران و رمز عبور یا کلید مخفی هرگز در دسترس نبود و کدهای دعوت و بازیابی از ۶ رقم به ۱۰ کاراکتر افزایش یافت.",
+     "کاربران باید مراقب فیشینگ باشند، رمز عبور و کلید مخفی را محفوظ نگه دارند و موارد مشکوک را به support@1password.com گزارش دهند."
+    ],
+    "hashtags": [
+     "1Password",
+     "امنیت",
+     "فیشینگ"
+    ],
+    "hook": "مهاجم از حساب GitHub یک کارمند به سامانه‌های داخلی 1Password نفوذ کرد و داده‌های مدیریتی مشتریان را دانلود کرد.",
+    "title": "حمله به 1Password: داده‌های مدیریتی کاربران دانلود شد"
+   },
+   "telegraph_url": "https://telegra.ph/گزارش-امنیتی-1Password-نفوذ-به-سیستم‌های-بک‌اند-و-حفظ-امنیت-گاوصندوق-کاربران-11-26",
+   "title": "1Password Security Incident",
+   "updated_at": 1795664257,
+   "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+   "url_key": "1password.com/blog/update-on-nov-2026-security-incident"
+  },
+  "hackernews:50646108": {
+   "attempts": 0,
+   "created_at": 1795664430,
+   "message_id": 274,
+   "score": 1015,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "OpenAI و Anthropic اثبات‌هایی برای VP≠VNP، فرضیهٔ ریمان و نمایهٔ ضرب ماتریس‌ها ارائه کرده‌اند.",
+     "این نتایج مرزهای بالا و پایین را برای مسائل قدیمی تطبیق می‌دهند و دورهٔ جدیدی از کشف ریاضی را رقم می‌زنند.",
+     "پژوهشگران نظریهٔ پیچیدگی بیشترین تأثیر را می‌پذیرند و اثبات P≠NP نیز نزدیک به نظر می‌رسد."
+    ],
+    "hashtags": [
+     "هوش_مصنوعی",
+     "نظریه_پیچیدگی",
+     "ریاضیات"
+    ],
+    "hook": "هوش مصنوعی چندین مسئلهٔ کلاسیک نظریهٔ پیچیدگی را با اثبات‌های دقیق حل کرده است.",
+    "title": "پیشرفت‌های بزرگ هوش مصنوعی در نظریهٔ پیچیدگی"
+   },
+   "telegraph_url": "https://telegra.ph/ادعای-اسکات-آرون‌سون-هوش-مصنوعی-چند-مسئله-بزرگ-ریاضی-را-حل-کرده-است-11-26",
+   "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
+   "updated_at": 1795664430,
+   "url": "https://scottaaronson.blog/?p=10379",
+   "url_key": "scottaaronson.blog/?p=10379"
+  },
+  "hackernews:50647673": {
+   "attempts": 1,
+   "created_at": 1795712221,
+   "last_error": "summarization: only 0 usable bullets after cleanup",
+   "score": 536,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "The New York Times warns photographers not to update Photoshop over AI features",
+   "updated_at": 1795712221,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+   "url_key": "theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
+  },
+  "hackernews:50648050": {
+   "attempts": 1,
+   "created_at": 1795712260,
+   "last_error": "summarization: model never returned valid JSON for hackernews:50648050",
+   "score": 512,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Much shorter version of GRH Lean verification from Anthropic",
+   "updated_at": 1795712260,
+   "url": "https://github.com/lsernau/grh-lean",
+   "url_key": "github.com/lsernau/grh-lean"
+  },
+  "hackernews:50653667": {
+   "attempts": 2,
+   "created_at": 1795743935,
+   "last_error": "summarization: model never returned valid JSON for hackernews:50653667",
+   "score": 465,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Intel One Mono font (2023)",
+   "updated_at": 1795782401,
+   "url": "https://github.com/intel/intel-one-mono",
+   "url_key": "github.com/intel/intel-one-mono"
+  },
+  "hackernews:50654289": {
+   "attempts": 1,
+   "created_at": 1795743978,
+   "last_error": "summarization: model never returned valid JSON for hackernews:50654289",
+   "score": 396,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Nextcloud Office Desktop app",
+   "updated_at": 1795743978,
+   "url": "https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/",
+   "url_key": "nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app"
+  },
+  "hackernews:50660180": {
+   "attempts": 1,
+   "created_at": 1795782359,
+   "message_id": 276,
+   "score": 1087,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "حضور هوش مصنوعی در فرآیند میزبانی شخصی، اصطکاک کارها را کم کرده و امکان خودکارسازی کامل زیرساخت‌ها را فراهم می‌کند.",
+     "این فناوری انگیزه کاربران برای امتحان کردن نرم‌افزارهای جدید و ساخت ابزارهای سفارشی روی سخت‌افزارهای قدرتمندتر را افزایش داده است.",
+     "توسعه‌دهنده‌ها با کمک این ابزارها می‌توانند چالش‌های فنی را راحت‌تر حل کنند و دوباره از تکرار فرآیند تنظیمات لذت ببرند."
+    ],
+    "hashtags": [
+     "self_hosting",
+     "ai_tools",
+     "devops"
+    ],
+    "hook": "استفاده از ابزارهای هوش مصنوعی باعث احیای اشتیاق توسعه‌دهندگان به مدیریت سرورهای شخصی شده است.",
+    "title": "هوش مصنوعی تجربه میزبانی شخصی را جذاب کرد"
+   },
+   "telegraph_url": "https://telegra.ph/هوش-مصنوعی-دوباره-خودمیزبانی-را-برای-یک-علاقه‌مند-جذاب-کرده-است-11-27",
+   "title": "AI made self-hosting fun again",
+   "updated_at": 1795822224,
+   "url": "https://janlukas.blog/posts/ai-self-hosting",
+   "url_key": "janlukas.blog/posts/ai-self-hosting"
+  },
+  "hackernews:50663595": {
+   "attempts": 0,
+   "created_at": 1795822262,
+   "message_id": 278,
+   "score": 672,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "مدل، گروهی خیالی می‌سازد و با تکیه بر آموخته‌هایش از گفت‌وگوهای شما، از زبان مدل‌ها درباره‌تان حرف می‌زند.",
+     "این خروجی هم سرگرم‌کننده است و هم نشان می‌دهد مدل چه چیزهایی از مکالمه‌های قبلی شما برداشت کرده است.",
+     "می‌توانید پرامپت را در ChatGPT، Gemini، Gemini یا دستیار دیگری که سابقه گفت‌وگوهایتان را دارد امتحان کنید."
+    ],
+    "hashtags": [
+     "هوش_مصنوعی",
+     "ChatGPT",
+     "پرامپت"
+    ],
+    "hook": "یک پرامپت ChatGPT را وادار می‌کند گفت‌وگوی گروهی خیالی مدل‌های هوش مصنوعی را درباره شما بسازد.",
+    "title": "پرامپتی برای گفت‌وگوی خیالی مدل‌ها درباره شما"
+   },
+   "telegraph_url": "https://telegra.ph/پرامپتی-که-هوش-مصنوعی-را-وادار-می‌کند-پشت-سرتان-غیبت-کند-11-27",
+   "title": "Group chat where your AI talks behind your back",
+   "updated_at": 1795822262,
+   "url": "https://construct22.com/",
+   "url_key": "construct22.com"
+  },
+  "hackernews:50664325": {
+   "attempts": 1,
+   "created_at": 1795852381,
+   "last_error": "summarization: model never returned valid JSON for hackernews:50664325",
+   "score": 676,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Claude sabotaging ML research tasks?",
+   "updated_at": 1795852381,
+   "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+   "url_key": "twitter.com/realastropulse/status/2126119408997466389"
+  },
+  "hackernews:50668145": {
+   "attempts": 2,
+   "created_at": 1795852423,
+   "last_error": "summarization: model never returned valid JSON for hackernews:50668145",
+   "score": 502,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+   "updated_at": 1795887343,
+   "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+   "url_key": "infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
+  },
+  "hackernews:50676390": {
+   "attempts": 1,
+   "created_at": 1795937498,
+   "last_error": "summarization: model never returned valid JSON for hackernews:50676390",
+   "score": 961,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "updated_at": 1795937498,
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "url_key": "xinyadu.github.io/blog/claude-code-sabotage.html"
+  },
+  "hackernews:50676672": {
+   "attempts": 1,
+   "created_at": 1795887308,
+   "message_id": 280,
+   "score": 986,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "توسعه‌دهنده Heretic اعلام کرد که پروژه آرشیو شده و دیگر به‌روزرسانی نمی‌شود.",
+     "مخزن برای جلوگیری از هرزنامه آرشیو شد و جامعه می‌تواند پروژه را ادامه دهد.",
+     "جامعه باید در Discord یا Matrix تصمیم بگیرد که آیا پروژه ادامه یابد."
+    ],
+    "hashtags": [
+     "Heretic",
+     "OpenSource",
+     "AI"
+    ],
+    "hook": "توسعه‌دهنده Heretic آرشیو مخزن و پایان همکاری خود را اعلام کرد.",
+    "title": "آرشیو شدن پروژه Heretic"
+   },
+   "telegraph_url": "https://telegra.ph/پایان-کار-پروژه-Heretic-و-بایگانی-مخزن-آن-11-28",
+   "title": "Farewell",
+   "updated_at": 1795909465,
+   "url": "https://github.com/p-e-w/heretic/issues/601",
+   "url_key": "github.com/p-e-w/heretic/issues/601"
+  },
+  "hackernews:50676723": {
+   "attempts": 0,
+   "created_at": 1795909607,
+   "message_id": 282,
+   "score": 985,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "Audible در وب‌سایت آمریکا گزینهٔ دانلود مستقیم کتاب‌های صوتی خریداری‌شده را حذف کرده است.",
+     "کاربران دسکتاپ گزینه‌های آفلاین کمتری دارند و Cloud Player برای پخش به اینترنت نیاز دارد.",
+     "خریداران با کارت یا اعتبار Audible باید از AudibleSync یا اپ‌های موبایل استفاده کنند و دانلود گروهی پشتیبانی نمی‌شود."
+    ],
+    "hashtags": [
+     "Audible",
+     "کتاب_صوتی",
+     "دیجیتال"
+    ],
+    "hook": "Audible در وب‌سایت آمریکا دانلود مستقیم فایل کتاب صوتی را حذف کرده و فقط پخش آنلاین یا AudibleSync را گذاشته است.",
+    "title": "Audible دانلود مستقیم کتاب صوتی را حذف کرد"
+   },
+   "telegraph_url": null,
+   "title": "Audible removes download option for purchased audiobooks",
+   "updated_at": 1795909607,
+   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+   "url_key": "consumerrights.wiki/w/audible_removes_download_option_for_purchased_audiobooks"
+  },
+  "hackernews:50678901": {
+   "attempts": 1,
+   "created_at": 1795937575,
+   "last_error": "summarization: model never returned valid JSON for hackernews:50678901",
+   "score": 791,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "updated_at": 1795937575,
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "url_key": "twitter.com/timsweeneyepic/status/2126682647862862063"
+  },
+  "hackernews:50681509": {
+   "attempts": 1,
+   "created_at": 1795974848,
+   "last_error": "summarization: model never returned valid JSON for hackernews:50681509",
+   "score": 548,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Gmail \"Send as\" ends January 2027",
+   "updated_at": 1795974848,
+   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "url_key": "emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+  },
+  "hackernews:50681616": {
+   "attempts": 1,
+   "created_at": 1795974885,
+   "last_error": "summarization: model never returned valid JSON for hackernews:50681616",
+   "score": 540,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "updated_at": 1795974885,
+   "url": "https://tinysfo.com/",
+   "url_key": "tinysfo.com"
+  },
+  "hackernews:50686688": {
+   "attempts": 0,
+   "created_at": 1795998302,
+   "message_id": 286,
+   "score": 585,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "نسخه 1.5.17 ابزار Antigravity CLI، سهمیه Gemini را برای کارگزاران سفارشی دقیقاً ۴ برابر نسخه 1.5.16 مصرف می‌کند.",
+     "در حالت پیش‌فرض بدون فلگ --agent، نرخ مصرف توکن نسبت به نسخه قبل ثابت مانده است.",
+     "توسعه‌دهندگان باید موقتاً به نسخه 1.5.16 بازگردند یا از کارگزار سفارشی پرهیز کنند."
+    ],
+    "hashtags": [
+     "Gemini_3.8_Flas",
+     "Gemini_API",
+     "Google_Bug"
+    ],
+    "hook": "نسخه جدید ابزار خط فرمان گوگل، سهمیه Gemini را برای کارگزاران سفارشی تا ۴ برابر افزایش می‌دهد.",
+    "title": "باگ مصرف ۴ برابر کوپه در Gemini 3.8 Flash"
+   },
+   "telegraph_url": "https://telegra.ph/افزایش-چهار-برابری-مصرف-کوپه-در-Google-Antigravity-برای-کارگزاران-سفارشی-11-30",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "updated_at": 1795998302,
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "url_key": "github.com/google-antigravity/antigravity-cli/issues/1890"
+  },
+  "hackernews:50690685": {
+   "attempts": 0,
+   "created_at": 1795998157,
+   "message_id": 284,
+   "score": 618,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "یک سرویس ایمیل یک‌یورویی روی سرور Hetzner در فاکن‌اشتاین با Stalwart و IMAP/POP3 ساخته شده است.",
+     "هدف آن کاهش وابستگی به شرکت‌های آمریکایی و حفظ حریم خصوصی ناشران کوچک است.",
+     "NIS2 مانع فروش می‌شود و ناشران ممکن است همچنان به Google و Microsoft وابسته بمانند."
+    ],
+    "hashtags": [
+     "ایمیل",
+     "NIS2",
+     "حریم_خصوصی"
+    ],
+    "hook": "یک توسعه‌دهنده سرور ایمیل یک‌یورویی اروپایی ساخت، اما قانون NIS2 ثبت آن را در ۲۵ کشور می‌خواهد.",
+    "title": "چرا نمی‌توان صندوق ایمیل یک‌یورویی فروخت"
+   },
+   "telegraph_url": "https://telegra.ph/چرا-مقررات-NIS2-مانع-از-راه‌اندازی-ایمیل-۱-یورویی-در-اروپا-شد-11-30",
+   "title": "Why I can't sell you a €1 email inbox",
+   "updated_at": 1795998157,
+   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+   "url_key": "jannis.io/why-i-cant-sell-you-a-eur1-email-inbox"
+  },
+  "hackernews:50691466": {
+   "attempts": 1,
+   "created_at": 1796046388,
+   "last_error": "summarization: model never returned valid JSON for hackernews:50691466",
+   "score": 517,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "updated_at": 1796046388,
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "url_key": "twitter.com/andrewcurran_/status/2127127873802911864"
+  },
+  "hackernews:50693315": {
+   "attempts": 1,
+   "created_at": 1796046316,
+   "last_error": "summarization: model never returned valid JSON for hackernews:50693315",
+   "score": 718,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Banned from Google?",
+   "updated_at": 1796046316,
+   "url": "https://bannedfromgoogle.com/",
+   "url_key": "bannedfromgoogle.com"
+  },
+  "hackernews:50698903": {
+   "attempts": 0,
+   "created_at": 1796104218,
+   "message_id": 288,
+   "score": 849,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این پروژه یک درایور کرنل لینوکس متن‌باز با زبان Rust است که جایگزین مستقیم ماژول اختصاصی NVIDIA می‌شود.",
+     "با حذف محدودیت‌های نرم‌افزاری، قابلیت‌هایی مانند P2P، GPUDirect RDMA و پشتیبانی از معماری‌های قدیمی تا جدید فعال می‌شود.",
+     "توسعه‌دهندگان لینوکس روی x86_64 و ARM64 می‌توانند بدون تغییر ابزارهایی چون CUDA و PyTorch از تمام توان سخت‌افزار استفاده کنند."
+    ],
+    "hashtags": [
+     "لینوکس",
+     "Rust",
+     "NVIDIA"
+    ],
+    "hook": "پروژه nvdriver جایگزینی متن‌باز و بدون محدودیت‌های نرم‌افزاری برای درایور کرنل لینوکس در GPUهای NVIDIA است.",
+    "title": "انتشار درایور متن‌باز nvdriver با Rust برای GPUهای NVIDIA"
+   },
+   "telegraph_url": "https://telegra.ph/پروژه-nvdriver-درایور-متن‌باز-و-مستقل-لینوکس-برای-کارت‌های-گرافیک-NVIDIA-با-زبان-Rust-12-01",
+   "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+   "updated_at": 1796104219,
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "url_key": "github.com/quixiai/nvdriver"
+  },
+  "hackernews:50707834": {
+   "attempts": 0,
+   "created_at": 1796104247,
+   "message_id": 290,
+   "score": 459,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این گزارش الگوریتمی کوانتومی و شبه‌چندجمله‌ای برای حمله به برخی شبکه‌های ساختاریافته بررسی می‌کند.",
+     "هزینه اجرای این حمله بسیار بالاست و فعلا استانداردهای ML-KEM و ML-DSA را تهدید نمی‌کند.",
+     "توسعه‌دهندگان باید گذار به PQC را ادامه دهند و طراحی سیستم‌های چابک و ترکیبی را در اولویت قرار دهند."
+    ],
+    "hashtags": [
+     "رمزنگاری",
+     "کوانتوم",
+     "Anthropic"
+    ],
+    "hook": "گروه بررسی حوادث رمزنگاری یافته‌های جدید Anthropic درباره امنیت پساکوانتومی را ارزیابی کرد.",
+    "title": "بررسی یافته‌های Anthropic درباره رمزنگاری شبکه‌ای"
+   },
+   "telegraph_url": "https://telegra.ph/ارزیابی-اولیه-از-یافته‌های-Anthropic-درباره-رمزنگاری-مبتنی-بر-شبکه-12-01",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "updated_at": 1796104247,
+   "url": "https://cirg.org/statements/1/",
+   "url_key": "cirg.org/statements/1"
+  },
+  "hackernews:50718402": {
+   "attempts": 0,
+   "created_at": 1796179260,
+   "message_id": 293,
+   "score": 1020,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این مدل frontier با وزن‌های باز برای کارهای مهندسی نرم‌افزار و جریان‌های کاری ایجنتیک بهینه‌سازی شده است.",
+     "طبق بنچمارک‌ها این مدل نسبت به Kimi K3.1 Pro حدود 50 درصد سریع‌تر و 10 درصد ارزان‌تر است.",
+     "توسعه‌دهندگان می‌توانند آن را با vLLM یا SGLang اجرا کنند یا از طریق ابزارهای کدنویسی به کار بگیرند."
+    ],
+    "hashtags": [
+     "Amazon",
+     "Ergo",
+     "هوش_مصنوعی"
+    ],
+    "hook": "آمازون مدل متن‌باز Ergo را با تمرکز بر سرعت، هزینه اقتصادی و توسعه نرم‌افزار منتشر کرد.",
+    "title": "آمازون مدل متن‌باز Ergo را معرفی کرد"
+   },
+   "telegraph_url": "https://telegra.ph/آمازون-مدل-متن‌باز-Ergo-را-برای-مهندسی-نرم‌افزار-معرفی-کرد-12-02",
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "updated_at": 1796179260,
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "url_key": "aboutamazon.com/amazon-ergo"
+  },
+  "hackernews:50722317": {
+   "attempts": 0,
+   "created_at": 1796179209,
+   "message_id": 292,
+   "score": 1145,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "شرکت Berkshire Hathaway خبر درگذشت Warren Buffett، سرمایه‌گذار پرآوازه و ملقب به پیشگوی اوماها را رسماً اعلام کرد.",
+     "او با استراتژی بلندمدت خود طی ۶ دهه، بازده سالانه ۲۰ درصدی ساخت و ارزش Berkshire را به بیش از ۱ تریلیون دلار رساند.",
+     "رهبری شرکت اکنون به Greg Abel سپرده شده و بخش عمده ثروت ۱۶۰ میلیارد دلاری او طبق تعهدش به امور خیریه واگذار خواهد شد."
+    ],
+    "hashtags": [
+     "سرمایه‌گذاری",
+     "وارن_بافت",
+     "اقتصاد"
+    ],
+    "hook": "Warren Buffett، مدیرعامل پیشین Berkshire Hathaway و اسطوره سرمایه‌گذاری جهان، در سن ۹۶ سالگی درگذشت.",
+    "title": "درگذشت Warren Buffett؛ اسطوره دنیای سرمایه‌گذاری"
+   },
+   "telegraph_url": "https://telegra.ph/وارن-بافت-سرمایه‌گذار-نامدار-و-مدیر-پیشین-برکشایر-هاتاوی-در-۹۶-سالگی-درگذشت-12-02",
+   "title": "Warren Buffett has died",
+   "updated_at": 1796179210,
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "url_key": "cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+  },
+  "hackernews:50744609": {
+   "attempts": 1,
+   "created_at": 1796358139,
+   "message_id": 300,
+   "score": 883,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این شرکت موعد گذار کامل را از 2029 به 2027 تغییر داده و سامانه‌های متکی بر RSA و رمزنگاری منحنی بیضوی را ارتقا می‌دهد.",
+     "پژوهش‌های شتاب‌گرفته با هوش مصنوعی، ضرورت این گذار را افزایش داده‌اند؛ هرچند نهادهای دولتی هنوز تهدیدی فوری و گسترده نمی‌بینند.",
+     "اکنون 73٪ اتصال‌های انسانی به شبکه Cloudflare رمزنگاری پساکوانتومی دارند، اما گواهی‌های کلاسیک هنوز هویت مقصد را تأیید می‌کنند."
+    ],
+    "hashtags": [
+     "Cloudflare",
+     "پساکوانتومی",
+     "امنیت_سایبری"
+    ],
+    "hook": "Cloudflare می‌خواهد همه سامانه‌هایش را تا 2027 به رمزنگاری پساکوانتومی مجهز کند.",
+    "title": "Cloudflare گذار کامل به رمزنگاری پساکوانتومی را جلو انداخت"
+   },
+   "telegraph_url": "https://telegra.ph/تسریع-برنامه-Cloudflare-برای-مهاجرت-کامل-به-رمزنگاری-پساکوانتومی-تا-سال-2027-12-04",
+   "title": "Cloudflare will be fully post-quantum in 2027",
+   "updated_at": 1796396218,
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "url_key": "blog.cloudflare.com/project-quantum-leap"
+  },
+  "hackernews:50749139": {
+   "attempts": 0,
+   "created_at": 1796396082,
+   "message_id": 297,
+   "score": 965,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "Rex ترمینالی با قابلیت چندپنجره‌ای است؛ نسخه macOS و اپ‌های iPhone و iPad عرضه شده‌اند.",
+     "سرور Rex روی Linux، Windows و FreeBSD اجرا می‌شود و نشست‌ها پس از قطع اتصال هم ادامه می‌یابند.",
+     "توسعه‌دهندگان می‌توانند با CLI و APIهای Rex ترمینال را از اسکریپت‌ها و عامل‌ها کنترل کنند؛ میزبانی شخصی هم ممکن است."
+    ],
+    "hashtags": [
+     "Rex",
+     "ترمینال",
+     "ابزار_توسعه"
+    ],
+    "hook": "Rex با حذف فهرست انتظار، رایگان و بدون نیاز به دعوت‌نامه یا حساب کاربری منتشر شد.",
+    "title": "Rex برای همه در دسترس قرار گرفت"
+   },
+   "telegraph_url": "https://telegra.ph/Rex-برای-همه-در-دسترس-قرار-گرفت-بدون-صف-انتظار-و-نیاز-به-حساب-12-04",
+   "title": "Rex is now available to everyone",
+   "updated_at": 1796396082,
+   "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "url_key": "superlogical.com/updates/rex-available-to-everyone"
+  },
+  "hackernews:50749376": {
+   "attempts": 0,
+   "created_at": 1796358089,
+   "message_id": 294,
+   "score": 835,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این مدل پایه 9 میلیارد پارامتری بر پایه معماری Qwen 3 و با آموزش روی حدود 10 تریلیون توکن توسعه یافته است.",
+     "تمامی وزن‌ها، چک‌پوینت‌ها، کدهای آموزش و داده‌های آن تحت مجوز Apache 2.0 به صورت کاملاً شفاف در دسترس عموم قرار دارد.",
+     "توسعه‌دهندگان می‌توانند این مدل پایه را با کتابخانه‌های transformers و vLLM برای فاین‌تیون و پژوهش به کار بگیرند."
+    ],
+    "hashtags": [
+     "OpenEuroLLM",
+     "هوش_مصنوعی",
+     "مدل_زبانی"
+    ],
+    "hook": "کنسرسیوم OpenEuroLLM نخستین مدل پایه خود را با نام Prelude 9B و تحت مجوز کاملاً آزاد Apache 2.0 عرضه کرد.",
+    "title": "معرفی Prelude 9B؛ نخستین مدل متن‌باز پروژه OpenEuroLLM"
+   },
+   "telegraph_url": "https://telegra.ph/کنسرسیوم-OpenEuroLLM-از-مدل-متن‌باز-Prelude-9B-رونمایی-کرد-12-04",
+   "title": "Prelude 9B open European model",
+   "updated_at": 1796358090,
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "url_key": "openeurollm.eu/blog/prelude-announcement"
+  },
+  "hackernews:50757517": {
+   "attempts": 0,
+   "created_at": 1796457075,
+   "message_id": 305,
+   "score": 554,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "مفهوم بدهی فکری به اولویت دادن به کارایی عملی بر درک واقعی فرآیندها اشاره دارد و اکنون با ChatGPT فراگیر شده است.",
+     "پژوهش MIT نشان می‌دهد نگارش با ChatGPT اتصال‌های مغزی، یادآوری مطالب و احساس مالکیت فکری کاربران را کاهش می‌دهد.",
+     "دانشجویان، تحلیل‌گران و سازمان‌ها باید مراقب باشند که تولید محتوا با AI جایگزین پرورش تخصص واقعی نشود."
+    ],
+    "hashtags": [
+     "هوش_مصنوعی",
+     "LLM",
+     "ChatGPT"
+    ],
+    "hook": "تکیه بر خروجی‌های LLM بدون درک عمیق سازوکار آن‌ها، پدیده‌ای به نام بدهی فکری و شناختی را در کارهای دانشی گسترش داده است.",
+    "title": "بدهی فکری در عصر هوش مصنوعی مولد چیست؟"
+   },
+   "telegraph_url": "https://telegra.ph/بدهی-فکری-در-عصر-هوش-مصنوعی-مولد-هزینه-پنهان-تکیه-بر-ابزارهای-هوشمند-12-05",
+   "title": "Intellectual Debt After Generative AI",
+   "updated_at": 1796457076,
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "url_key": "noemamag.com/intellectual-debt-after-generative-ai"
+  },
+  "hackernews:50761662": {
+   "attempts": 1,
+   "created_at": 1796542676,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 419,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Owls in Towels",
+   "updated_at": 1796542676,
+   "url": "https://owlsintowels.org/",
+   "url_key": "owlsintowels.org"
+  },
+  "hackernews:50762368": {
+   "attempts": 0,
+   "created_at": 1796457157,
+   "message_id": 308,
+   "score": 501,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "این ابزار تبلیغات و برنامه‌های مزاحم را خاموش کرده و یک لانچر ساده به سبک Apple TV جایگزین صفحه اصلی می‌کند.",
+     "هیچ برنامه‌ای حذف نمی‌شود و تمام تغییرات به صورت کامل و تنها با اجرای یک دستور قابل بازگشت است.",
+     "دارندگان تلویزیون‌های Android TV و Google TV با فعال‌سازی Wi-Fi debugging و کمک دستیار کدنویسی می‌توانند از آن استفاده کنند."
+    ],
+    "hashtags": [
+     "AndroidTV",
+     "GoogleTV",
+     "متن_باز"
+    ],
+    "hook": "با این ابزار متن‌باز، بدون نیاز به روت و از طریق Wi-Fi، تبلیغات و برنامه‌های اضافی تلویزیون را غیرفعال کنید.",
+    "title": "ابزار CleanYourTV برای حذف تبلیغات از Android TV"
+   },
+   "telegraph_url": "https://telegra.ph/حذف-تبلیغات-و-برنامه‌های-اضافی-از-Android-TV-و-Google-TV-بدون-نیاز-به-روت-با-ابزار-CleanYourTV-12-05",
+   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "updated_at": 1796457157,
+   "url": "https://cleanyour.tv",
+   "url_key": "cleanyour.tv"
+  },
+  "hackernews:50762585": {
+   "attempts": 0,
+   "created_at": 1796423587,
+   "message_id": 303,
+   "score": 642,
+   "source": "hackernews",
+   "status": "PUBLISHED",
+   "summary": {
+    "bullets": [
+     "مقاله احتمال می‌دهد مدل‌های زبانی حمله‌ای عملی به برخی منحنی‌های ECC با کلید 256‌بیتی را بازتولید کرده باشند.",
+     "نویسنده این احتمال را با توصیه‌های قدیمی NSA و کنارگذاشتن P-256 مرتبط می‌داند؛ این برداشت تأییدشده نیست.",
+     "توسعه‌دهندگان و کاربران ابزارهایی مانند Chrome، Signal و WireGuard باید پیگیر هشدارهای رسمی درباره ECC باشند."
+    ],
+    "hashtags": [
+     "رمزنگاری",
+     "هوش_مصنوعی",
+     "امنیت_سایبری"
+    ],
+    "hook": "نویسنده گمان می‌کند هشدار تازه NSA درباره ECC شاید به ضعفی قدیمی مربوط باشد، اما مدرکی قطعی ارائه نمی‌کند.",
+    "title": "آیا هوش مصنوعی ضعف رمزنگاری ECC را بازکشف کرده؟"
+   },
+   "telegraph_url": "https://telegra.ph/آیا-هوش-مصنوعی-حمله‌ای-را-کشف-کرده-که-NSA-سال‌ها-از-آن-آگاه-بود-12-04",
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "updated_at": 1796423588,
+   "url": "https://an.dywa.ng/ecc.html",
+   "url_key": "an.dywa.ng/ecc.html"
+  },
+  "hackernews:50768834": {
+   "attempts": 1,
+   "created_at": 1796493727,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 771,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "updated_at": 1796493727,
+   "url": "https://echo.ls/dots-cwc/",
+   "url_key": "echo.ls/dots-cwc"
+  },
+  "hackernews:50772169": {
+   "attempts": 2,
+   "created_at": 1796493727,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 815,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Your Attention Costs $100k",
+   "updated_at": 1796515687,
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "url_key": "tornikeo.com/your-attention-costs-100k"
+  },
+  "hackernews:50775641": {
+   "attempts": 2,
+   "created_at": 1796515687,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 825,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "updated_at": 1796542675,
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "url_key": "anthropic.com/news/joint-statement-cryptography"
+  },
+  "hackernews:50778049": {
+   "attempts": 1,
+   "created_at": 1796579675,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 435,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "OpenBridge, a modern standard for industrial UIs",
+   "updated_at": 1796579675,
+   "url": "https://www.openbridge.no",
+   "url_key": "openbridge.no"
+  },
+  "hackernews:50779419": {
+   "attempts": 2,
+   "created_at": 1796579675,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 477,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "The bitter lesson for agent memory",
+   "updated_at": 1796602580,
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "url_key": "hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+  },
+  "hackernews:50783703": {
+   "attempts": 2,
+   "created_at": 1796602579,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 647,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "LLM UI smells and how to avoid them",
+   "updated_at": 1796632411,
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "url_key": "gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+  },
+  "hackernews:50787332": {
+   "attempts": 1,
+   "created_at": 1796632411,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 626,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "updated_at": 1796632411,
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "url_key": "newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
+  },
+  "hackernews:50793983": {
+   "attempts": 1,
+   "created_at": 1796684088,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 503,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Critical Vulnerability Chain in TeamViewer Clients",
+   "updated_at": 1796684088,
+   "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+   "url_key": "teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017"
+  },
+  "hackernews:50797973": {
+   "attempts": 1,
+   "created_at": 1796727454,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 736,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Ask HN: Is learning a waste of time?",
+   "updated_at": 1796727454,
+   "url": "https://news.ycombinator.com/item?id=50797973",
+   "url_key": "news.ycombinator.com/item?id=50797973"
+  },
+  "hackernews:50798828": {
+   "attempts": 2,
+   "created_at": 1796684089,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 484,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Thank You HN: Six Years of Mathematics",
+   "updated_at": 1796727454,
+   "url": "https://news.ycombinator.com/item?id=50798828",
+   "url_key": "news.ycombinator.com/item?id=50798828"
+  },
+  "hackernews:50805617": {
+   "attempts": 1,
+   "created_at": 1796772910,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1392,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Tell HN: Ten years ago I asked HN for help",
+   "updated_at": 1796772910,
+   "url": "https://news.ycombinator.com/item?id=50805617",
+   "url_key": "news.ycombinator.com/item?id=50805617"
+  },
+  "hackernews:50808749": {
+   "attempts": 1,
+   "created_at": 1796815679,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 921,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Ask HN: I'm burned out",
+   "updated_at": 1796815679,
+   "url": "https://news.ycombinator.com/item?id=50808749",
+   "url_key": "news.ycombinator.com/item?id=50808749"
+  },
+  "hackernews:50810966": {
+   "attempts": 2,
+   "created_at": 1796772910,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 754,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Nano Banana 3",
+   "updated_at": 1796815679,
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "url_key": "blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3"
+  },
+  "hackernews:50826306": {
+   "attempts": 1,
+   "created_at": 1796871999,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 803,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "The internet needs new locks. Don't let NSA pick them",
+   "updated_at": 1796871999,
+   "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "url_key": "soghoian.net/blog/internet-needs-new-locks"
+  },
+  "hackernews:50826766": {
+   "attempts": 1,
+   "created_at": 1796871999,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 704,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+   "updated_at": 1796871999,
+   "url": "https://twitter.com/i/trending/2130681329087906197",
+   "url_key": "twitter.com/i/trending/2130681329087906197"
+  },
+  "hackernews:50836021": {
+   "attempts": 1,
+   "created_at": 1796926624,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 822,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+   "updated_at": 1796926624,
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "url_key": "blog.cloudflare.com/1111-withdrawal-from-belgium"
+  },
+  "hackernews:50836606": {
+   "attempts": 1,
+   "created_at": 1796980667,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 919,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "New Danish social network Theta reaches 86k users in two days",
+   "updated_at": 1796980667,
+   "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+   "url_key": "cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days"
+  },
+  "hackernews:50837118": {
+   "attempts": 1,
+   "created_at": 1796926624,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 2407,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+   "updated_at": 1796926624,
+   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+   "url_key": "hyperknot.com/blog/github-sponsors-fee-bug"
+  },
+  "hackernews:50842081": {
+   "attempts": 1,
+   "created_at": 1796980668,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 689,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Evangelion UI",
+   "updated_at": 1796980668,
+   "url": "https://www.ff.bio/ui/evangelion",
+   "url_key": "ff.bio/ui/evangelion"
+  },
+  "hackernews:50850418": {
+   "attempts": 1,
+   "created_at": 1797054842,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 941,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "OpenFace – A permanent archive for open-source AI models",
+   "updated_at": 1797054842,
+   "url": "https://openface.co/",
+   "url_key": "openface.co"
+  },
+  "hackernews:50854703": {
+   "attempts": 1,
+   "created_at": 1797113681,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 832,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Stop the STOP CSAM Act",
+   "updated_at": 1797113681,
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "url_key": "blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act"
+  },
+  "hackernews:50857431": {
+   "attempts": 1,
+   "created_at": 1797054841,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1295,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "GPT-6.3 Astra",
+   "updated_at": 1797054841,
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "url_key": "openai.com/index/introducing-gpt-6-3-astra"
+  },
+  "hackernews:50861500": {
+   "attempts": 1,
+   "created_at": 1797168669,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 793,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "How Diplomats See the World",
+   "updated_at": 1797168669,
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "url_key": "asteriskmag.com/issues/15/how-diplomats-see-the-world"
+  },
+  "hackernews:50863065": {
+   "attempts": 1,
+   "created_at": 1797113681,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 665,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "updated_at": 1797113681,
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "url_key": "danshapiro.com/blog/2026/12/search-smuggling"
+  },
+  "hackernews:50870018": {
+   "attempts": 1,
+   "created_at": 1797168670,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 585,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "I found re-used images in Alzheimer's papers",
+   "updated_at": 1797168670,
+   "url": "https://science.caseyhandmer.com/alzheimers/",
+   "url_key": "science.caseyhandmer.com/alzheimers"
+  },
+  "hackernews:50876802": {
+   "attempts": 1,
+   "created_at": 1797226903,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 457,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "First steps on a new server",
+   "updated_at": 1797226903,
+   "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+   "url_key": "david.alvarezrosa.com/posts/first-steps-on-a-new-server"
+  },
+  "hackernews:50880229": {
+   "attempts": 1,
+   "created_at": 1797226903,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 441,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+   "updated_at": 1797226903,
+   "url": "https://gravitylinux.org/blog/m4-release/",
+   "url_key": "gravitylinux.org/blog/m4-release"
+  },
+  "hackernews:50889013": {
+   "attempts": 1,
+   "created_at": 1797299431,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1881,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "updated_at": 1797299431,
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "url_key": "api-docs.deepseek.com/zh-cn/updates"
+  },
+  "hackernews:50895017": {
+   "attempts": 1,
+   "created_at": 1797299431,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1046,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Skydive",
+   "updated_at": 1797299431,
+   "url": "https://openai.com/index/meet-skydive/",
+   "url_key": "openai.com/index/meet-skydive"
+  },
+  "hackernews:50906074": {
+   "attempts": 1,
+   "created_at": 1797376297,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 511,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Ask HN: How do I stop getting dumber",
+   "updated_at": 1797376297,
+   "url": "https://news.ycombinator.com/item?id=50906074",
+   "url_key": "news.ycombinator.com/item?id=50906074"
+  },
+  "hackernews:50906571": {
+   "attempts": 2,
+   "created_at": 1797376296,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1555,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "updated_at": 1797421527,
+   "url": "https://github.com/lostfnm/hotd0g",
+   "url_key": "github.com/lostfnm/hotd0g"
+  },
+  "hackernews:50909348": {
+   "attempts": 1,
+   "created_at": 1797421528,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 913,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "OpenPilot 1.0",
+   "updated_at": 1797421528,
+   "url": "https://blog.comma.ai/openpilot1.0/",
+   "url_key": "blog.comma.ai/openpilot1.0"
+  },
+  "hackernews:50921547": {
+   "attempts": 1,
+   "created_at": 1797455208,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 549,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Gemini Titanium",
+   "updated_at": 1797455208,
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "url_key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
+  },
+  "hackernews:50924202": {
+   "attempts": 3,
+   "created_at": 1797455208,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1060,
+   "source": "hackernews",
+   "status": "FAILED",
+   "title": "The End of Anna's Archive",
+   "updated_at": 1797501324,
+   "url": "https://annas-archive.gl/",
+   "url_key": "annas-archive.gl"
+  },
+  "hackernews:50925154": {
+   "attempts": 3,
+   "created_at": 1797530192,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1624,
+   "source": "hackernews",
+   "status": "FAILED",
+   "title": "Own Your Phone",
+   "updated_at": 1797571618,
+   "url": "https://www.ownyourphone.org/",
+   "url_key": "ownyourphone.org"
+  },
+  "hackernews:50927814": {
+   "attempts": 1,
+   "created_at": 1797472079,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 848,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "I don't want your goddamn Claude output",
+   "updated_at": 1797472079,
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "url_key": "news.ycombinator.com/item?id=50927814"
+  },
+  "hackernews:50927980": {
+   "attempts": 2,
+   "created_at": 1797501325,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1545,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+   "updated_at": 1797530192,
+   "url": "https://news.ycombinator.com/item?id=50927980",
+   "url_key": "news.ycombinator.com/item?id=50927980"
+  },
+  "hackernews:50936183": {
+   "attempts": 3,
+   "created_at": 1797545277,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1089,
+   "source": "hackernews",
+   "status": "FAILED",
+   "title": "Bill C-22's passage is a generational mistake",
+   "updated_at": 1797598207,
+   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "url_key": "openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+  },
+  "hackernews:50940325": {
+   "attempts": 1,
+   "created_at": 1797598207,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 1457,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Mistral 5 Nano and Flash",
+   "updated_at": 1797598207,
+   "url": "https://mistral.ai/news/mistral-5/",
+   "url_key": "mistral.ai/news/mistral-5"
+  },
+  "hackernews:50947153": {
+   "attempts": 1,
+   "created_at": 1797623208,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 761,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "The Hacker News community in your city",
+   "updated_at": 1797623208,
+   "url": "https://meet.hn",
+   "url_key": "meet.hn"
+  },
+  "hackernews:50951237": {
+   "attempts": 2,
+   "created_at": 1797623208,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 970,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Long Live Anna's Archive",
+   "updated_at": 1797640317,
+   "url": "https://murugappan.com/long-live-annas-archive/",
+   "url_key": "murugappan.com/long-live-annas-archive"
+  },
+  "hackernews:50953587": {
+   "attempts": 1,
+   "created_at": 1797671805,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 681,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Gemini Helium",
+   "updated_at": 1797671805,
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "url_key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+  },
+  "hackernews:50955002": {
+   "attempts": 2,
+   "created_at": 1797640317,
+   "last_error": "summarization: gateway API error 402 HTTP_402: این مدل نیازمند پکیج توکنی است و سهمیهٔ توکنی فعالی نداری — از داشبورد یک پکیج توکنی تهیه یا تمدید کن. (No active token plan with remaining quota for 't-gemini-3.8-flash'.)",
+   "score": 830,
+   "source": "hackernews",
+   "status": "RETRY",
+   "title": "Anna's Archive Torrent Swarm Triage",
+   "updated_at": 1797671804,
+   "url": "https://project-elyx.github.io/ATor/",
+   "url_key": "project-elyx.github.io/ator"
+  }
+ },
+ "version": 1
+}
